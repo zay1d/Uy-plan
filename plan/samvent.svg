@@ -227,13 +227,15 @@
 <text x="82.52" y="51.23" font-size="2.0" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">вентилятор 1</text>
 <text x="84.52" y="37.51" font-size="2.0" fill="#8a5a44" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">выброс во двор</text>
 <text x="78.22" y="80.30" font-size="2.0" fill="#6c3fc4" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">регулятор</text>
-<text x="12.00" y="155.50" font-size="4.2" fill="#1c2228" text-anchor="start" font-weight="700">1-й ЭТАЖ — гостиная и комната</text><text x="118.00" y="155.50" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">подписи слева — правая половина такая же</text>
+<text x="12.00" y="155.50" font-size="4.2" fill="#1c2228" text-anchor="start" font-weight="700">1-й ЭТАЖ — зал, кухня и комната</text><text x="118.00" y="155.50" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">подписи слева — правая половина такая же</text>
 <rect x="55.00" y="227.94" width="176.30" height="55.04" fill="#eef4e8" stroke="none" stroke-width="0"/>
 <rect x="55.00" y="163.44" width="176.30" height="14.62" fill="#eef4e8" stroke="none" stroke-width="0"/>
 <text x="143.15" y="253.74" font-size="3.2" fill="#9db48f" text-anchor="middle" font-weight="700">ДВОР</text>
 <text x="143.15" y="169.03" font-size="2.6" fill="#9db48f" text-anchor="middle" font-weight="700">ЗАДНИЙ ДВОР</text>
-<rect x="17.16" y="169.46" width="34.40" height="113.52" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="234.74" y="169.46" width="34.40" height="113.52" fill="#fbfaf6" stroke="none" stroke-width="0"/>
+<rect x="17.16" y="225.53" width="34.40" height="57.45" fill="#fbfaf6" stroke="none" stroke-width="0"/>
+<rect x="234.74" y="225.53" width="34.40" height="57.45" fill="#fbfaf6" stroke="none" stroke-width="0"/>
+<rect x="17.16" y="169.46" width="34.40" height="55.04" fill="#fbfaf6" stroke="none" stroke-width="0"/>
+<rect x="234.74" y="169.46" width="34.40" height="55.04" fill="#fbfaf6" stroke="none" stroke-width="0"/>
 <rect x="53.54" y="227.94" width="22.27" height="18.66" fill="#fbfaf6" stroke="none" stroke-width="0"/>
 <rect x="210.49" y="227.94" width="22.27" height="18.66" fill="#fbfaf6" stroke="none" stroke-width="0"/>
 <rect x="55.00" y="214.61" width="51.99" height="9.89" fill="#fbfaf6" stroke="none" stroke-width="0"/>
@@ -315,6 +317,8 @@
 <rect x="174.11" y="164.39" width="2.15" height="6.19" fill="#2b2f33" stroke="none" stroke-width="0"/>
 <rect x="74.35" y="245.14" width="3.44" height="3.44" fill="#2b2f33" stroke="none" stroke-width="0"/>
 <rect x="208.51" y="245.14" width="3.44" height="3.44" fill="#2b2f33" stroke="none" stroke-width="0"/>
+<rect x="17.16" y="224.50" width="34.40" height="1.03" fill="#6f767c" stroke="none" stroke-width="0"/>
+<rect x="234.74" y="224.50" width="34.40" height="1.03" fill="#6f767c" stroke="none" stroke-width="0"/>
 <rect x="88.50" y="181.50" width="2.19" height="30.96" fill="#6f767c" stroke="none" stroke-width="0"/>
 <rect x="90.69" y="206.87" width="5.59" height="2.15" fill="#6f767c" stroke="none" stroke-width="0"/>
 <rect x="103.12" y="206.87" width="3.87" height="2.15" fill="#6f767c" stroke="none" stroke-width="0"/>
@@ -345,15 +349,18 @@
 <rect x="232.76" y="227.94" width="0.56" height="4.73" fill="#fff" stroke="#3d8fd1" stroke-width="0.28"/>
 <rect x="55.00" y="246.60" width="19.35" height="0.52" fill="#fff" stroke="#3d8fd1" stroke-width="0.28"/>
 <rect x="211.95" y="246.60" width="19.35" height="0.52" fill="#fff" stroke="#3d8fd1" stroke-width="0.28"/>
-<text x="34.36" y="210.74" font-size="3.1" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Гостиная</text>
-<text x="251.94" y="210.74" font-size="3.1" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Гостиная</text>
+<text x="34.36" y="252.88" font-size="3.1" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Зал</text>
+<text x="251.94" y="252.88" font-size="3.1" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Зал</text>
+<text x="34.36" y="200.42" font-size="3.1" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Кухня</text>
+<text x="251.94" y="200.42" font-size="3.1" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Кухня</text>
 <text x="64.67" y="239.12" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Тамбур</text>
 <text x="221.62" y="239.12" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Тамбур</text>
 <text x="66.18" y="219.34" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Холл</text>
 <text x="219.26" y="219.34" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Холл</text>
 <text x="124.57" y="201.28" font-size="3.1" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Комната</text>
 <text x="157.43" y="201.28" font-size="3.1" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Комната</text>
-<polyline points="34.36,263.20 37.80,224.50 68.76,219.34 95.42,213.32 99.72,204.72" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="34.36,263.20 45.54,242.56 53.28,236.54 63.60,230.52 68.76,219.34 95.42,213.32 99.72,204.72" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="43.82,178.92 46.40,203.00 57.58,218.48" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
 <polyline points="127.24,193.54 118.64,218.48 105.74,218.48 100.58,211.60" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
 <polyline points="96.71,193.54 96.71,193.54 96.71,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="95.85,193.54 95.85,193.54 95.85,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
@@ -374,11 +381,13 @@
 <line x1="136.49" y1="181.50" x2="136.49" y2="187.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="136.49" cy="181.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="136.49" y="182.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
 <line x1="97.52" y1="207.94" x2="101.92" y2="207.94" stroke="#2e9e55" stroke-width="0.9"/>
 <line x1="108.06" y1="216.28" x2="108.06" y2="220.68" stroke="#2e9e55" stroke-width="0.9"/>
+<line x1="53.28" y1="234.34" x2="53.28" y2="238.74" stroke="#2e9e55" stroke-width="0.9"/>
 <polyline points="92.84,209.02 92.84,209.02 92.84,185.37 93.27,185.37 93.27,185.37" fill="none" stroke="#6c3fc4" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0.7"/>
 <polyline points="92.84,209.02 92.84,209.02" fill="none" stroke="#6c3fc4" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0.7"/>
 <circle cx="90.67" cy="185.16" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="90.67" y="185.91" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">3</text>
 <circle cx="92.84" cy="212.42" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="92.84" y="213.17" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">4</text>
-<polyline points="251.94,263.20 248.50,224.50 217.54,219.34 186.58,213.32 182.28,204.72" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="251.94,263.20 240.76,242.56 233.02,236.54 222.70,230.52 217.54,219.34 186.58,213.32 182.28,204.72" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="242.48,178.92 239.90,203.00 228.72,218.48" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
 <polyline points="154.76,193.54 163.36,218.48 176.26,218.48 181.42,211.60" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
 <polyline points="185.29,193.54 185.29,193.54 185.29,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="186.15,193.54 186.15,193.54 186.15,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
@@ -399,6 +408,7 @@
 <line x1="145.51" y1="181.50" x2="145.51" y2="187.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="145.51" cy="181.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="145.51" y="182.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
 <line x1="180.08" y1="207.94" x2="184.48" y2="207.94" stroke="#2e9e55" stroke-width="0.9"/>
 <line x1="173.94" y1="216.28" x2="173.94" y2="220.68" stroke="#2e9e55" stroke-width="0.9"/>
+<line x1="233.02" y1="234.34" x2="233.02" y2="238.74" stroke="#2e9e55" stroke-width="0.9"/>
 <polyline points="189.16,209.02 189.16,209.02 189.16,185.37 188.73,185.37 188.73,185.37" fill="none" stroke="#6c3fc4" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0.7"/>
 <polyline points="189.16,209.02 189.16,209.02" fill="none" stroke="#6c3fc4" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0.7"/>
 <circle cx="191.33" cy="185.16" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="191.33" y="185.91" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">3</text>
@@ -432,7 +442,7 @@
 <text x="288.00" y="109.00" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="700"></text><text x="297.00" y="109.00" font-size="2.8" fill="#1c2228" text-anchor="start" font-weight="600">Детская (крыло)</text><text x="327.50" y="109.00" font-size="2.8" fill="#1f74d1" text-anchor="start" font-weight="400">2 К</text><text x="341.00" y="109.00" font-size="2.8" fill="#1c2228" text-anchor="end" font-weight="700">90</text><text x="343.00" y="109.00" font-size="2.7" fill="#e07b16" text-anchor="start" font-weight="400">В2 кладовая · 2 трубы</text>
 <text x="288.00" y="113.20" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="700"></text><text x="297.00" y="113.20" font-size="2.8" fill="#1c2228" text-anchor="start" font-weight="600">Детская (центр)</text><text x="327.50" y="113.20" font-size="2.8" fill="#1f74d1" text-anchor="start" font-weight="400">2 К</text><text x="341.00" y="113.20" font-size="2.8" fill="#1c2228" text-anchor="end" font-weight="700">120</text><text x="343.00" y="113.20" font-size="2.7" fill="#e07b16" text-anchor="start" font-weight="400">В3 общий с/у · 3 трубы</text>
 <line x1="288" y1="114.40000000000005" x2="406" y2="114.40000000000005" stroke="#dde" stroke-width="0.25"/>
-<text x="288.00" y="117.40" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="700">1 эт.</text><text x="297.00" y="117.40" font-size="2.8" fill="#1c2228" text-anchor="start" font-weight="600">Гостиная (крыло)</text><text x="327.50" y="117.40" font-size="2.8" fill="#1f74d1" text-anchor="start" font-weight="400">3 К</text><text x="341.00" y="117.40" font-size="2.8" fill="#1c2228" text-anchor="end" font-weight="700">160</text><text x="343.00" y="117.40" font-size="2.7" fill="#e07b16" text-anchor="start" font-weight="400">В4 ванная · 4 трубы</text>
+<text x="288.00" y="117.40" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="700">1 эт.</text><text x="297.00" y="117.40" font-size="2.8" fill="#1c2228" text-anchor="start" font-weight="600">Зал 2 К + кухня 1 К</text><text x="327.50" y="117.40" font-size="2.8" fill="#1f74d1" text-anchor="start" font-weight="400">3 К</text><text x="341.00" y="117.40" font-size="2.8" fill="#1c2228" text-anchor="end" font-weight="700">160</text><text x="343.00" y="117.40" font-size="2.7" fill="#e07b16" text-anchor="start" font-weight="400">В4 ванная · 4 трубы</text>
 <text x="288.00" y="121.60" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="700"></text><text x="297.00" y="121.60" font-size="2.8" fill="#1c2228" text-anchor="start" font-weight="600">Комната (центр)</text><text x="327.50" y="121.60" font-size="2.8" fill="#1f74d1" text-anchor="start" font-weight="400">2 К</text><text x="341.00" y="121.60" font-size="2.8" fill="#1c2228" text-anchor="end" font-weight="700">120</text><text x="343.00" y="121.60" font-size="2.7" fill="#e07b16" text-anchor="start" font-weight="400">В5 с/у · 3 трубы</text>
 <line x1="288" y1="123.00000000000006" x2="406" y2="123.00000000000006" stroke="#bbc" stroke-width="0.3"/>
 <text x="288.00" y="126.30" font-size="2.8" fill="#1c2228" text-anchor="start" font-weight="700">Вентилятор 1 (2 эт.): 330 м³/ч → брать 350–400</text>

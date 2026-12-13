@@ -4,8 +4,10 @@
 <g clip-path="url(#half)">
 <rect x="103.44" y="153.58" width="172.86" height="110.08" fill="#eef4e8" stroke="none" stroke-width="0"/>
 <rect x="103.44" y="26.30" width="172.86" height="27.52" fill="#eef4e8" stroke="none" stroke-width="0"/>
-<rect x="27.76" y="36.62" width="68.80" height="227.04" fill="#fdfcf8" stroke="none" stroke-width="0"/>
-<rect x="462.92" y="36.62" width="68.80" height="227.04" fill="#fdfcf8" stroke="none" stroke-width="0"/>
+<rect x="27.76" y="148.76" width="68.80" height="114.90" fill="#fdfcf8" stroke="none" stroke-width="0"/>
+<rect x="462.92" y="148.76" width="68.80" height="114.90" fill="#fdfcf8" stroke="none" stroke-width="0"/>
+<rect x="27.76" y="36.62" width="68.80" height="110.08" fill="#fdfcf8" stroke="none" stroke-width="0"/>
+<rect x="462.92" y="36.62" width="68.80" height="110.08" fill="#fdfcf8" stroke="none" stroke-width="0"/>
 <rect x="100.52" y="153.58" width="44.55" height="37.32" fill="#fdfcf8" stroke="none" stroke-width="0"/>
 <rect x="414.42" y="153.58" width="44.55" height="37.32" fill="#fdfcf8" stroke="none" stroke-width="0"/>
 <rect x="103.44" y="126.92" width="103.97" height="19.78" fill="#fdfcf8" stroke="none" stroke-width="0"/>
@@ -95,6 +97,8 @@
 <rect x="341.66" y="26.47" width="4.30" height="12.38" fill="#2b2f33" stroke="none" stroke-width="0"/>
 <rect x="142.14" y="187.98" width="6.88" height="6.88" fill="#2b2f33" stroke="none" stroke-width="0"/>
 <rect x="410.46" y="187.98" width="6.88" height="6.88" fill="#2b2f33" stroke="none" stroke-width="0"/>
+<rect x="27.76" y="146.70" width="68.80" height="2.06" fill="#6f767c" stroke="none" stroke-width="0"/>
+<rect x="462.92" y="146.70" width="68.80" height="2.06" fill="#6f767c" stroke="none" stroke-width="0"/>
 <rect x="170.43" y="60.70" width="4.39" height="61.92" fill="#6f767c" stroke="none" stroke-width="0"/>
 <rect x="174.82" y="111.44" width="11.18" height="4.30" fill="#6f767c" stroke="none" stroke-width="0"/>
 <rect x="199.67" y="111.44" width="7.74" height="4.30" fill="#6f767c" stroke="none" stroke-width="0"/>
@@ -128,8 +132,10 @@
 </g>
 <line x1="275.44" y1="23.72" x2="275.44" y2="275.70" stroke="#5b646b" stroke-width="0.3" stroke-dasharray="3 1 0.6 1"/>
 <text x="276.94" y="205.18" font-size="2.0" fill="#5b646b" text-anchor="middle" font-weight="600" transform="rotate(90 276.94 205.18)">ось дома — дальше зеркально</text>
-<text x="62.16" y="158.74" font-size="3.0" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">Кухня · столовая · гостиная</text>
-<text x="62.16" y="162.04" font-size="2.1" fill="#5b646b" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">400 × 1320 см</text>
+<text x="62.16" y="172.50" font-size="3.0" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">Зал</text>
+<text x="62.16" y="175.80" font-size="2.1" fill="#5b646b" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">400 × 668 см</text>
+<text x="62.16" y="134.66" font-size="3.0" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">Кухня · столовая</text>
+<text x="62.16" y="137.96" font-size="2.1" fill="#5b646b" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">400 × 640 см</text>
 <text x="155.04" y="136.72" font-size="3.0" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">Холл</text>
 <text x="122.79" y="181.10" font-size="3.0" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">Тамбур</text>
 <text x="191.16" y="79.62" font-size="3.0" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">Ванная</text>
@@ -140,8 +146,8 @@
 <text x="204.92" y="215.50" font-size="3.4" fill="#9db48f" text-anchor="middle" font-weight="700">ДВОР</text>
 <text x="154.18" y="39.20" font-size="2.3" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">внутр. дворик</text>
 <text x="241.04" y="39.20" font-size="2.3" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">дворик / котельная</text>
-<line x1="94.76" y1="191.42" x2="62.16" y2="224.10" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
-<line x1="94.76" y1="150.14" x2="62.16" y2="108.86" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
+<line x1="94.76" y1="191.42" x2="62.16" y2="210.34" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
+<line x1="92.26" y1="144.90" x2="62.16" y2="108.86" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="94.76" y1="57.26" x2="62.16" y2="65.86" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="136.12" y1="144.90" x2="137.84" y2="136.38" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="136.12" y1="144.90" x2="191.16" y2="126.92" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
@@ -152,8 +158,8 @@
 <line x1="183.42" y1="117.54" x2="194.60" y2="74.46" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="213.60" y1="123.48" x2="242.59" y2="101.98" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="126.66" y1="62.50" x2="118.06" y2="51.82" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
-<circle cx="62.16" cy="224.10" r="2.0" fill="#fff" stroke="#c27c0e" stroke-width="0.45"/>
-<path d="M60.75,222.69 L63.57,225.51 M63.57,222.69 L60.75,225.51" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="62.16" cy="210.34" r="2.0" fill="#fff" stroke="#c27c0e" stroke-width="0.45"/>
+<path d="M60.75,208.93 L63.57,211.75 M63.57,208.93 L60.75,211.75" stroke="#c27c0e" stroke-width="0.4"/>
 <circle cx="62.16" cy="108.86" r="2.0" fill="#fff" stroke="#c27c0e" stroke-width="0.45"/>
 <path d="M60.75,107.45 L63.57,110.27 M63.57,107.45 L60.75,110.27" stroke="#c27c0e" stroke-width="0.4"/>
 <circle cx="62.16" cy="65.86" r="2.0" fill="#fff" stroke="#c27c0e" stroke-width="0.45"/>
@@ -179,8 +185,8 @@
 <path d="M241.17,100.57 L244.00,103.39 M244.00,100.57 L241.17,103.39" stroke="#c27c0e" stroke-width="0.4"/>
 <circle cx="94.76" cy="191.42" r="1.2" fill="#fff" stroke="#1c2228" stroke-width="0.35"/>
 <line x1="93.84" y1="190.65" x2="92.39" y2="189.43" stroke="#1c2228" stroke-width="0.35"/>
-<circle cx="94.76" cy="150.14" r="1.2" fill="#fff" stroke="#1c2228" stroke-width="0.35"/>
-<line x1="93.84" y1="149.37" x2="92.39" y2="148.15" stroke="#1c2228" stroke-width="0.35"/>
+<circle cx="92.26" cy="144.90" r="1.2" fill="#fff" stroke="#1c2228" stroke-width="0.35"/>
+<line x1="93.03" y1="143.98" x2="94.25" y2="142.53" stroke="#1c2228" stroke-width="0.35"/>
 <circle cx="94.76" cy="57.26" r="1.2" fill="#fff" stroke="#1c2228" stroke-width="0.35"/>
 <line x1="93.84" y1="56.49" x2="92.39" y2="55.27" stroke="#1c2228" stroke-width="0.35"/>
 <circle cx="136.12" cy="144.90" r="1.2" fill="#fff" stroke="#1c2228" stroke-width="0.35"/>
@@ -219,6 +225,8 @@
 <text x="74.20" y="40.92" font-size="2.0" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">110</text>
 <path d="M27.76,108.96 A1.5,1.5 0 0 1 27.76,111.96 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
 <path d="M27.76,105.76 A1.5,1.5 0 0 1 27.76,108.76 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
+<path d="M62.06,148.76 A1.5,1.5 0 0 1 59.06,148.76 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
+<path d="M65.26,148.76 A1.5,1.5 0 0 1 62.26,148.76 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
 <path d="M27.76,230.22 A1.5,1.5 0 0 1 27.76,233.22 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
 <path d="M27.76,227.02 A1.5,1.5 0 0 1 27.76,230.02 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
 <path d="M27.76,222.60 A1.5,1.5 0 0 1 27.76,225.60 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>

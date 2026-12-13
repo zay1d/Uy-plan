@@ -30,8 +30,10 @@
 <rect class="bg" width="34100" height="19800"/>
 <rect class="yard" x="6000" y="10600" width="20500" height="6400"/>
 <rect class="yard" x="6000" y="3300" width="20500" height="1500"/>
-<rect class="room" x="1600" y="3800" width="4000" height="13200"/>
-<rect class="room" x="26900" y="3800" width="4000" height="13200"/>
+<rect class="room" x="1600" y="10320" width="4000" height="6680"/>
+<rect class="room" x="26900" y="10320" width="4000" height="6680"/>
+<rect class="room" x="1600" y="3800" width="4000" height="6400"/>
+<rect class="room" x="26900" y="3800" width="4000" height="6400"/>
 <rect class="room" x="5830" y="10600" width="2590" height="2170"/>
 <rect class="room" x="24080" y="10600" width="2590" height="2170"/>
 <rect class="room" x="6000" y="9050" width="6045" height="1150"/>
@@ -681,6 +683,8 @@
 <rect class="ext" x="11895" y="3210" width="255" height="720"/>
 <rect class="ext" x="19850" y="4675" width="250" height="125"/>
 <rect class="ext" x="19850" y="3210" width="250" height="720"/>
+<rect class="part" x="1600" y="10200" width="4000" height="120"/>
+<rect class="part" x="26900" y="10200" width="4000" height="120"/>
 <rect class="part" x="9895" y="5200" width="255" height="3600"/>
 <rect class="part" x="10150" y="8150" width="650" height="250"/>
 <rect class="part" x="11595" y="8150" width="450" height="250"/>
@@ -764,15 +768,21 @@
 <text class="small" x="12020" y="4365" text-anchor="middle" fill="#8e44ad" font-weight="700">↔74</text>
 <text class="small" x="19975" y="4365" text-anchor="middle" fill="#8e44ad" font-weight="700">↔74</text>
 <g class="dim"><line x1="1600" y1="16670" x2="5600" y2="16670"/><line x1="1510" y1="16760" x2="1690" y2="16580"/><line x1="5510" y1="16760" x2="5690" y2="16580"/><text x="3600.0" y="16600" text-anchor="middle">400</text></g>
-<g class="dim"><line x1="1930" y1="17000" x2="1930" y2="3800"/><line x1="1840" y1="17090" x2="2020" y2="16910"/><line x1="1840" y1="3890" x2="2020" y2="3710"/><text x="1860" y="10400.0" text-anchor="middle" transform="rotate(-90 1860 10400.0)">1320</text></g>
-<text class="name" x="3600" y="7400" text-anchor="middle">Крыло</text>
-<text class="small" x="3600" y="7700" text-anchor="middle">кирпичных перегородок нет</text>
-<text class="sub" x="3600" y="7960" text-anchor="middle">52.8 м²</text>
+<g class="dim"><line x1="1930" y1="17000" x2="1930" y2="10320"/><line x1="1840" y1="17090" x2="2020" y2="16910"/><line x1="1840" y1="10410" x2="2020" y2="10230"/><text x="1860" y="13660.0" text-anchor="middle" transform="rotate(-90 1860 13660.0)">668</text></g>
+<text class="name" x="3600" y="13500" text-anchor="middle">Зал</text>
+<text class="sub" x="3600" y="13800" text-anchor="middle">26.7 м²</text>
 <g class="dim"><line x1="26900" y1="16670" x2="30900" y2="16670"/><line x1="26810" y1="16760" x2="26990" y2="16580"/><line x1="30810" y1="16760" x2="30990" y2="16580"/><text x="28900.0" y="16600" text-anchor="middle">400</text></g>
-<g class="dim"><line x1="27230" y1="17000" x2="27230" y2="3800"/><line x1="27140" y1="17090" x2="27320" y2="16910"/><line x1="27140" y1="3890" x2="27320" y2="3710"/><text x="27160" y="10400.0" text-anchor="middle" transform="rotate(-90 27160 10400.0)">1320</text></g>
-<text class="name" x="28900" y="7400" text-anchor="middle">Крыло</text>
-<text class="small" x="28900" y="7700" text-anchor="middle">кирпичных перегородок нет</text>
-<text class="sub" x="28900" y="7960" text-anchor="middle">52.8 м²</text>
+<g class="dim"><line x1="27230" y1="17000" x2="27230" y2="10320"/><line x1="27140" y1="17090" x2="27320" y2="16910"/><line x1="27140" y1="10410" x2="27320" y2="10230"/><text x="27160" y="13660.0" text-anchor="middle" transform="rotate(-90 27160 13660.0)">668</text></g>
+<text class="name" x="28900" y="13500" text-anchor="middle">Зал</text>
+<text class="sub" x="28900" y="13800" text-anchor="middle">26.7 м²</text>
+<g class="dim"><line x1="1600" y1="9870" x2="5600" y2="9870"/><line x1="1510" y1="9960" x2="1690" y2="9780"/><line x1="5510" y1="9960" x2="5690" y2="9780"/><text x="3600.0" y="9800" text-anchor="middle">400</text></g>
+<g class="dim"><line x1="1930" y1="10200" x2="1930" y2="3800"/><line x1="1840" y1="10290" x2="2020" y2="10110"/><line x1="1840" y1="3890" x2="2020" y2="3710"/><text x="1860" y="7000.0" text-anchor="middle" transform="rotate(-90 1860 7000.0)">640</text></g>
+<text class="name" x="3600" y="7400" text-anchor="middle">Кухня-столовая</text>
+<text class="sub" x="3600" y="7700" text-anchor="middle">25.6 м²</text>
+<g class="dim"><line x1="26900" y1="9870" x2="30900" y2="9870"/><line x1="26810" y1="9960" x2="26990" y2="9780"/><line x1="30810" y1="9960" x2="30990" y2="9780"/><text x="28900.0" y="9800" text-anchor="middle">400</text></g>
+<g class="dim"><line x1="27230" y1="10200" x2="27230" y2="3800"/><line x1="27140" y1="10290" x2="27320" y2="10110"/><line x1="27140" y1="3890" x2="27320" y2="3710"/><text x="27160" y="7000.0" text-anchor="middle" transform="rotate(-90 27160 7000.0)">640</text></g>
+<text class="name" x="28900" y="7400" text-anchor="middle">Кухня-столовая</text>
+<text class="sub" x="28900" y="7700" text-anchor="middle">25.6 м²</text>
 <text class="name" x="7125" y="11900" text-anchor="middle">Тамбур (витраж)</text>
 <text class="sub" x="7125" y="12200" text-anchor="middle">259×217 · 5.6 м²</text>
 <text class="name" x="25375" y="11900" text-anchor="middle">Тамбур (витраж)</text>
