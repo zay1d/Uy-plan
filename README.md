@@ -31,3 +31,10 @@
 - `plan/samvent.pdf` / `samvent.png` — простой чертёж для мастеров: оба этажа на 1 листе A3
 - модель — `tools/samvent.py`, чертёж — `tools/make_samvent.py` + `tools/render_samvent.js`
 - прежний вариант с рекуператором (не используется): `tools/vent.py`, `tools/make_vent.py`, `plan/ventilyaciya.pdf`
+
+## Электрика
+
+- `plan/elektrika.pdf` (2 листа A3) и `plan/elektrika-1.png`, `elektrika-2.png` — розетки с высотами,
+  выключатели и светильники (пунктир — что чем включается), интернет, кондиционеры, щит, расстановка кухни
+  и мебели, список линий щита. Нарисована левая половина дома, правая — зеркально.
+- чертёж — `tools/make_elektrika.py` + `tools/render_elektrika.js`
