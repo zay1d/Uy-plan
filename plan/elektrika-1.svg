@@ -50,8 +50,6 @@
 <rect x="48.40" y="36.62" width="13.76" height="10.32" fill="#ebe4d6" stroke="#a3abb2" stroke-width="0.25"/>
 <rect x="62.16" y="36.62" width="22.36" height="10.32" fill="#ebe4d6" stroke="#a3abb2" stroke-width="0.25"/>
 <rect x="53.56" y="95.10" width="17.20" height="27.52" fill="#f3f3f0" stroke="#a3abb2" stroke-width="0.25"/>
-<rect x="80.22" y="203.46" width="16.34" height="41.28" fill="#f3f3f0" stroke="#a3abb2" stroke-width="0.25"/>
-<text x="88.39" y="224.80" font-size="1.95" fill="#7b8389" text-anchor="middle" font-weight="600">диван</text>
 <rect x="27.76" y="210.34" width="6.88" height="27.52" fill="#f3f3f0" stroke="#a3abb2" stroke-width="0.25"/>
 <text x="31.20" y="224.80" font-size="1.95" fill="#7b8389" text-anchor="middle" font-weight="600">ТВ</text>
 <rect x="238.89" y="89.94" width="34.40" height="27.52" fill="#f3f3f0" stroke="#a3abb2" stroke-width="0.25"/>
@@ -147,6 +145,8 @@
 <text x="154.18" y="39.20" font-size="2.3" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">внутр. дворик</text>
 <text x="241.04" y="39.20" font-size="2.3" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">дворик / котельная</text>
 <line x1="94.76" y1="191.42" x2="62.16" y2="210.34" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
+<line x1="94.76" y1="191.42" x2="84.52" y2="208.62" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
+<line x1="94.76" y1="191.42" x2="92.26" y2="153.06" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="92.26" y1="144.90" x2="62.16" y2="108.86" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="94.76" y1="57.26" x2="62.16" y2="65.86" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="136.12" y1="144.90" x2="137.84" y2="136.38" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
@@ -157,7 +157,34 @@
 <line x1="183.42" y1="117.54" x2="184.28" y2="102.67" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="183.42" y1="117.54" x2="194.60" y2="74.46" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="213.60" y1="123.48" x2="242.59" y2="101.98" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
+<line x1="213.60" y1="123.48" x2="223.84" y2="134.66" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="126.66" y1="62.50" x2="118.06" y2="51.82" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
+<polyline points="32.06,259.36 92.26,259.36 92.26,153.06 32.06,153.06 32.06,259.36" fill="none" stroke="#e0a100" stroke-width="0.55" stroke-dasharray="2.2 0.8" stroke-linejoin="round"/>
+<polyline points="39.80,248.18 84.52,248.18 84.52,208.62 84.52,169.06 39.80,169.06 39.80,208.62" fill="none" stroke="#c27c0e" stroke-width="0.2" stroke-dasharray="0.5 0.6"/>
+<circle cx="39.80" cy="248.18" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="39.80" cy="248.18" r="0.35" fill="#c27c0e"/>
+<circle cx="84.52" cy="248.18" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="84.52" cy="248.18" r="0.35" fill="#c27c0e"/>
+<circle cx="84.52" cy="208.62" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="84.52" cy="208.62" r="0.35" fill="#c27c0e"/>
+<circle cx="84.52" cy="169.06" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="84.52" cy="169.06" r="0.35" fill="#c27c0e"/>
+<circle cx="39.80" cy="169.06" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="39.80" cy="169.06" r="0.35" fill="#c27c0e"/>
+<circle cx="39.80" cy="208.62" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="39.80" cy="208.62" r="0.35" fill="#c27c0e"/>
+<polyline points="223.84,134.66 261.68,134.66 261.68,72.74 223.84,72.74" fill="none" stroke="#c27c0e" stroke-width="0.2" stroke-dasharray="0.5 0.6"/>
+<circle cx="223.84" cy="134.66" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="223.84" cy="134.66" r="0.35" fill="#c27c0e"/>
+<circle cx="261.68" cy="134.66" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="261.68" cy="134.66" r="0.35" fill="#c27c0e"/>
+<circle cx="261.68" cy="72.74" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="261.68" cy="72.74" r="0.35" fill="#c27c0e"/>
+<circle cx="223.84" cy="72.74" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="223.84" cy="72.74" r="0.35" fill="#c27c0e"/>
+<text x="62.16" y="207.34" font-size="1.8" fill="#c27c0e" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">1 люстра</text>
+<text x="84.52" y="245.78" font-size="1.8" fill="#c27c0e" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">2 споты</text>
+<text x="62.16" y="156.66" font-size="1.8" fill="#c27c0e" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">3 лента</text>
 <circle cx="62.16" cy="210.34" r="2.0" fill="#fff" stroke="#c27c0e" stroke-width="0.45"/>
 <path d="M60.75,208.93 L63.57,211.75 M63.57,208.93 L60.75,211.75" stroke="#c27c0e" stroke-width="0.4"/>
 <circle cx="62.16" cy="108.86" r="2.0" fill="#fff" stroke="#c27c0e" stroke-width="0.45"/>
@@ -185,6 +212,8 @@
 <path d="M241.17,100.57 L244.00,103.39 M244.00,100.57 L241.17,103.39" stroke="#c27c0e" stroke-width="0.4"/>
 <circle cx="94.76" cy="191.42" r="1.2" fill="#fff" stroke="#1c2228" stroke-width="0.35"/>
 <line x1="93.84" y1="190.65" x2="92.39" y2="189.43" stroke="#1c2228" stroke-width="0.35"/>
+<line x1="94.12" y1="190.40" x2="93.12" y2="188.79" stroke="#1c2228" stroke-width="0.35"/>
+<line x1="94.47" y1="190.26" x2="94.01" y2="188.41" stroke="#1c2228" stroke-width="0.35"/>
 <circle cx="92.26" cy="144.90" r="1.2" fill="#fff" stroke="#1c2228" stroke-width="0.35"/>
 <line x1="93.03" y1="143.98" x2="94.25" y2="142.53" stroke="#1c2228" stroke-width="0.35"/>
 <circle cx="94.76" cy="57.26" r="1.2" fill="#fff" stroke="#1c2228" stroke-width="0.35"/>
@@ -202,6 +231,7 @@
 <line x1="182.40" y1="118.18" x2="180.79" y2="119.18" stroke="#1c2228" stroke-width="0.35"/>
 <circle cx="213.60" cy="123.48" r="1.2" fill="#fff" stroke="#1c2228" stroke-width="0.35"/>
 <line x1="214.52" y1="124.25" x2="215.97" y2="125.47" stroke="#1c2228" stroke-width="0.35"/>
+<line x1="214.24" y1="124.50" x2="215.24" y2="126.11" stroke="#1c2228" stroke-width="0.35"/>
 <circle cx="126.66" cy="62.50" r="1.2" fill="#fff" stroke="#1c2228" stroke-width="0.35"/>
 <line x1="125.89" y1="63.42" x2="124.67" y2="64.87" stroke="#1c2228" stroke-width="0.35"/>
 <path d="M27.76,85.86 A1.5,1.5 0 0 1 27.76,88.86 Z" fill="#d0342c" stroke="#fff" stroke-width="0.25"/>
@@ -233,7 +263,12 @@
 <text x="30.06" y="224.80" font-size="2.0" fill="#1c2228" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">110</text>
 <path d="M96.56,247.22 A1.5,1.5 0 0 1 96.56,244.22 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
 <path d="M96.56,250.42 A1.5,1.5 0 0 1 96.56,247.42 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
-<path d="M96.56,202.38 A1.5,1.5 0 0 1 96.56,199.38 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
+<path d="M96.56,206.80 A1.5,1.5 0 0 1 96.56,203.80 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
+<path d="M96.56,210.00 A1.5,1.5 0 0 1 96.56,207.00 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
+<path d="M27.76,176.04 A1.5,1.5 0 0 1 27.76,179.04 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
+<path d="M27.76,172.84 A1.5,1.5 0 0 1 27.76,175.84 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
+<path d="M88.06,263.66 A1.5,1.5 0 0 1 91.06,263.66 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
+<path d="M84.86,263.66 A1.5,1.5 0 0 1 87.86,263.66 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
 <path d="M150.10,146.70 A1.5,1.5 0 0 1 153.10,146.70 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
 <path d="M207.41,67.36 A1.5,1.5 0 0 1 207.41,64.36 Z" fill="#0f8a7e" stroke="#fff" stroke-width="0.25"/>
 <text x="205.11" y="66.56" font-size="2.0" fill="#0f8a7e" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">110</text>
@@ -315,37 +350,50 @@
 <text x="301.00" y="70.80" font-size="2.4" fill="#5b646b" text-anchor="start" font-weight="400">включается с 1-го и 2-го этажа)</text>
 <circle cx="295.00" cy="74.10" r="2.0" fill="#fff" stroke="#c27c0e" stroke-width="0.45"/>
 <path d="M293.59,72.69 L296.41,75.51 M296.41,72.69 L293.59,75.51" stroke="#c27c0e" stroke-width="0.4"/>
-<text x="301.00" y="75.00" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">светильник; пунктир — от какого</text>
-<text x="301.00" y="78.60" font-size="2.4" fill="#5b646b" text-anchor="start" font-weight="400">выключателя он включается</text>
-<polygon points="293.65,80.90 296.35,80.90 295.00,83.20" fill="#2d6cdf"/>
-<text x="301.00" y="82.80" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">интернет LAN (витая пара FTP 5e)</text>
-<rect x="292.00" y="85.00" width="6" height="2.2" fill="#dceefa" stroke="#3d8fd1" stroke-width="0.3"/>
-<text x="301.00" y="87.00" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">кондиционер, h 2,4 м; рядом его</text>
-<text x="301.00" y="90.60" font-size="2.4" fill="#5b646b" text-anchor="start" font-weight="400">розетка, к нар. блоку — трасса</text>
-<circle cx="295.00" cy="93.90" r="1.3" fill="#fff" stroke="#6c3fc4" stroke-width="0.45"/>
-<text x="295.00" y="94.55" font-size="1.8" fill="#6c3fc4" text-anchor="middle" font-weight="700">В</text>
-<text x="301.00" y="94.80" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">вентиляция «СамВент»</text>
-<rect x="292.50" y="97.00" width="5" height="2.2" fill="#1c2228"/>
-<text x="301.00" y="99.00" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">ЩР — электрощит, h 1,6 м</text>
-<rect x="293.00" y="101.20" width="4" height="2.2" fill="#2d6cdf"/>
-<text x="301.00" y="103.20" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">СЩ — щиток интернета (роутер)</text>
-<text x="292.00" y="109.90" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ВЫСОТЫ ОТ ЧИСТОГО ПОЛА</text>
-<text x="292.00" y="114.70" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">30 — обычные розетки · 70 — у кровати</text>
-<text x="292.00" y="118.70" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">90 — над письменным столом</text>
-<text x="292.00" y="122.70" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">110 — над столешницей кухни, за ТВ, в санузле</text>
-<text x="292.00" y="126.70" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">выключатели — 90 см, 10–15 см от проёма</text>
-<text x="292.00" y="133.20" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">КУХНЯ — ПОЧЕМУ ТАК</text>
-<text x="292.00" y="138.00" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Мойка и посудомойка рядом: одна вода и слив.</text>
-<text x="292.00" y="142.00" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Холодильник — в конце ряда, не у плиты.</text>
-<text x="292.00" y="146.00" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Варочная — между мойкой и холодильником.</text>
-<text x="292.00" y="150.00" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Розетки над столешницей — не ближе 60 см</text>
-<text x="292.00" y="154.00" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   от мойки. Розетки ПММ и духовки — в</text>
-<text x="292.00" y="158.00" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   соседнем шкафу, чтобы их можно было выключить.</text>
-<text x="292.00" y="162.00" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Варочная: если газовая — нужна только</text>
-<text x="292.00" y="166.00" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   обычная розетка 30 см для розжига.</text>
-<text x="292.00" y="172.50" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">УЧЕСТЬ</text>
-<text x="292.00" y="177.30" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Наружные блоки кондиционеров — не на стены</text>
-<text x="292.00" y="181.30" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   по границе соседей (левая и северная).</text>
-<text x="292.00" y="185.30" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Котёл — через стабилизатор, своя линия.</text>
-<text x="292.00" y="189.30" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Дверь в ванную на кирпичном плане не видна —</text>
-<text x="292.00" y="193.30" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   выключатель стоит в холле, уточните по месту.</text></svg>
+<text x="301.00" y="75.00" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">люстра / светильник; пунктир — от</text>
+<text x="301.00" y="78.60" font-size="2.4" fill="#5b646b" text-anchor="start" font-weight="400">какого выключателя он включается</text>
+<circle cx="293.40" cy="81.90" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="293.40" cy="81.90" r="0.35" fill="#c27c0e"/>
+<circle cx="296.60" cy="81.90" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="296.60" cy="81.90" r="0.35" fill="#c27c0e"/>
+<text x="301.00" y="82.80" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">точечные светильники (споты)</text>
+<polyline points="291.80,86.10 298.20,86.10" fill="none" stroke="#e0a100" stroke-width="0.55" stroke-dasharray="2.2 0.8" stroke-linejoin="round"/>
+<text x="301.00" y="87.00" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">светодиодная лента (подсветка)</text>
+<polygon points="293.65,89.30 296.35,89.30 295.00,91.60" fill="#2d6cdf"/>
+<text x="301.00" y="91.20" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">интернет LAN (витая пара FTP 5e)</text>
+<rect x="292.00" y="93.40" width="6" height="2.2" fill="#dceefa" stroke="#3d8fd1" stroke-width="0.3"/>
+<text x="301.00" y="95.40" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">кондиционер, h 2,4 м; рядом его</text>
+<text x="301.00" y="99.00" font-size="2.4" fill="#5b646b" text-anchor="start" font-weight="400">розетка, к нар. блоку — трасса</text>
+<circle cx="295.00" cy="102.30" r="1.3" fill="#fff" stroke="#6c3fc4" stroke-width="0.45"/>
+<text x="295.00" y="102.95" font-size="1.8" fill="#6c3fc4" text-anchor="middle" font-weight="700">В</text>
+<text x="301.00" y="103.20" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">вентиляция «СамВент»</text>
+<rect x="292.50" y="105.40" width="5" height="2.2" fill="#1c2228"/>
+<text x="301.00" y="107.40" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">ЩР — электрощит, h 1,6 м</text>
+<rect x="293.00" y="109.60" width="4" height="2.2" fill="#2d6cdf"/>
+<text x="301.00" y="111.60" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">СЩ — щиток интернета (роутер)</text>
+<text x="292.00" y="118.30" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">СВЕТ — СКОЛЬКО КЛАВИШ</text>
+<text x="292.00" y="123.10" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">Зал — 3 клавиши: 1 люстра, 2 споты,</text>
+<text x="292.00" y="127.10" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   3 лента по периметру потолка.</text>
+<text x="292.00" y="131.10" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">Спальни — 2 клавиши: 1 люстра, 2 споты.</text>
+<text x="292.00" y="135.10" font-size="2.45" fill="#5b646b" text-anchor="start" font-weight="400">Под споты и ленту — потолок из гипсокартона</text>
+<text x="292.00" y="138.60" font-size="2.45" fill="#5b646b" text-anchor="start" font-weight="400">или натяжной (опуск 8–10 см).</text>
+<text x="292.00" y="145.10" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ВЫСОТЫ ОТ ЧИСТОГО ПОЛА</text>
+<text x="292.00" y="149.90" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">30 — обычные розетки · 70 — у кровати</text>
+<text x="292.00" y="153.90" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">90 — над письменным столом</text>
+<text x="292.00" y="157.90" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">110 — над столешницей кухни, за ТВ, в санузле</text>
+<text x="292.00" y="161.90" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">выключатели — 90 см, 10–15 см от проёма</text>
+<text x="292.00" y="168.40" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">КУХНЯ — ПОЧЕМУ ТАК</text>
+<text x="292.00" y="173.20" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Мойка и посудомойка рядом: одна вода и слив.</text>
+<text x="292.00" y="177.20" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Холодильник — в конце ряда, не у плиты.</text>
+<text x="292.00" y="181.20" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Варочная — между мойкой и холодильником.</text>
+<text x="292.00" y="185.20" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Розетки над столешницей — не ближе 60 см</text>
+<text x="292.00" y="189.20" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   от мойки. Розетки ПММ и духовки — в</text>
+<text x="292.00" y="193.20" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   соседнем шкафу, чтобы их можно было выключить.</text>
+<text x="292.00" y="197.20" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Варочная: если газовая — нужна только</text>
+<text x="292.00" y="201.20" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   обычная розетка 30 см для розжига.</text>
+<text x="292.00" y="207.70" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">УЧЕСТЬ</text>
+<text x="292.00" y="212.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Наружные блоки кондиционеров — не на стены</text>
+<text x="292.00" y="216.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   по границе соседей (левая и северная).</text>
+<text x="292.00" y="220.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Котёл — через стабилизатор, своя линия.</text>
+<text x="292.00" y="224.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Дверь в ванную на кирпичном плане не видна —</text>
+<text x="292.00" y="228.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   выключатель стоит в холле, уточните по месту.</text></svg>

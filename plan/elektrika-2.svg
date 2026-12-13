@@ -153,6 +153,7 @@
 <text x="154.18" y="39.20" font-size="2.3" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">внутр. дворик</text>
 <text x="241.04" y="39.20" font-size="2.3" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">кровля 1-го эт.</text>
 <line x1="76.78" y1="185.39" x2="62.16" y2="224.10" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
+<line x1="76.78" y1="185.39" x2="86.24" y2="200.02" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="54.42" y1="185.39" x2="57.00" y2="169.06" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="77.72" y1="126.92" x2="66.46" y2="128.98" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="144.72" y1="144.90" x2="86.24" y2="157.02" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
@@ -160,8 +161,37 @@
 <line x1="144.72" y1="144.90" x2="194.60" y2="127.78" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="144.72" y1="144.90" x2="136.98" y2="62.70" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="76.78" y1="118.76" x2="62.16" y2="79.62" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
+<line x1="76.78" y1="118.76" x2="86.24" y2="103.70" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="184.28" y1="111.00" x2="203.20" y2="91.66" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="222.20" y1="123.48" x2="246.89" y2="98.54" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
+<line x1="222.20" y1="123.48" x2="230.72" y2="134.66" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
+<polyline points="38.08,253.34 86.24,253.34 86.24,200.02 38.08,200.02" fill="none" stroke="#c27c0e" stroke-width="0.2" stroke-dasharray="0.5 0.6"/>
+<circle cx="38.08" cy="253.34" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="38.08" cy="253.34" r="0.35" fill="#c27c0e"/>
+<circle cx="86.24" cy="253.34" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="86.24" cy="253.34" r="0.35" fill="#c27c0e"/>
+<circle cx="86.24" cy="200.02" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="86.24" cy="200.02" r="0.35" fill="#c27c0e"/>
+<circle cx="38.08" cy="200.02" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="38.08" cy="200.02" r="0.35" fill="#c27c0e"/>
+<polyline points="38.08,103.70 86.24,103.70 86.24,46.94 38.08,46.94" fill="none" stroke="#c27c0e" stroke-width="0.2" stroke-dasharray="0.5 0.6"/>
+<circle cx="38.08" cy="103.70" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="38.08" cy="103.70" r="0.35" fill="#c27c0e"/>
+<circle cx="86.24" cy="103.70" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="86.24" cy="103.70" r="0.35" fill="#c27c0e"/>
+<circle cx="86.24" cy="46.94" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="86.24" cy="46.94" r="0.35" fill="#c27c0e"/>
+<circle cx="38.08" cy="46.94" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="38.08" cy="46.94" r="0.35" fill="#c27c0e"/>
+<polyline points="230.72,134.66 263.40,134.66 263.40,72.74 230.72,72.74" fill="none" stroke="#c27c0e" stroke-width="0.2" stroke-dasharray="0.5 0.6"/>
+<circle cx="230.72" cy="134.66" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="230.72" cy="134.66" r="0.35" fill="#c27c0e"/>
+<circle cx="263.40" cy="134.66" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="263.40" cy="134.66" r="0.35" fill="#c27c0e"/>
+<circle cx="263.40" cy="72.74" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="263.40" cy="72.74" r="0.35" fill="#c27c0e"/>
+<circle cx="230.72" cy="72.74" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="230.72" cy="72.74" r="0.35" fill="#c27c0e"/>
 <circle cx="62.16" cy="224.10" r="2.0" fill="#fff" stroke="#c27c0e" stroke-width="0.45"/>
 <path d="M60.75,222.69 L63.57,225.51 M63.57,222.69 L60.75,225.51" stroke="#c27c0e" stroke-width="0.4"/>
 <circle cx="57.00" cy="169.06" r="2.0" fill="#fff" stroke="#c27c0e" stroke-width="0.45"/>
@@ -185,6 +215,7 @@
 <path d="M245.47,97.13 L248.30,99.95 M248.30,97.13 L245.47,99.95" stroke="#c27c0e" stroke-width="0.4"/>
 <circle cx="76.78" cy="185.39" r="1.2" fill="#fff" stroke="#1c2228" stroke-width="0.35"/>
 <line x1="76.01" y1="186.31" x2="74.79" y2="187.77" stroke="#1c2228" stroke-width="0.35"/>
+<line x1="75.76" y1="186.03" x2="74.15" y2="187.04" stroke="#1c2228" stroke-width="0.35"/>
 <circle cx="54.42" cy="185.39" r="1.2" fill="#fff" stroke="#1c2228" stroke-width="0.35"/>
 <line x1="53.65" y1="186.31" x2="52.43" y2="187.77" stroke="#1c2228" stroke-width="0.35"/>
 <circle cx="77.72" cy="126.92" r="1.2" fill="#fff" stroke="#1c2228" stroke-width="0.35"/>
@@ -197,10 +228,12 @@
 <path d="M144.72,143.70 A1.2,1.2 0 0 1 144.72,146.10 Z" fill="#1c2228"/>
 <circle cx="76.78" cy="118.76" r="1.2" fill="#fff" stroke="#1c2228" stroke-width="0.35"/>
 <line x1="77.55" y1="117.84" x2="78.77" y2="116.38" stroke="#1c2228" stroke-width="0.35"/>
+<line x1="77.80" y1="118.12" x2="79.41" y2="117.11" stroke="#1c2228" stroke-width="0.35"/>
 <circle cx="184.28" cy="111.00" r="1.2" fill="#fff" stroke="#1c2228" stroke-width="0.35"/>
 <line x1="183.51" y1="111.92" x2="182.29" y2="113.38" stroke="#1c2228" stroke-width="0.35"/>
 <circle cx="222.20" cy="123.48" r="1.2" fill="#fff" stroke="#1c2228" stroke-width="0.35"/>
 <line x1="223.12" y1="124.25" x2="224.57" y2="125.47" stroke="#1c2228" stroke-width="0.35"/>
+<line x1="222.84" y1="124.50" x2="223.84" y2="126.11" stroke="#1c2228" stroke-width="0.35"/>
 <path d="M27.76,242.60 A1.5,1.5 0 0 1 27.76,245.60 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
 <path d="M27.76,239.40 A1.5,1.5 0 0 1 27.76,242.40 Z" fill="#1c2228" stroke="#fff" stroke-width="0.25"/>
 <text x="30.06" y="243.20" font-size="2.0" fill="#1c2228" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">70</text>
@@ -300,87 +333,98 @@
 <text x="301.00" y="70.80" font-size="2.4" fill="#5b646b" text-anchor="start" font-weight="400">включается с 1-го и 2-го этажа)</text>
 <circle cx="295.00" cy="74.10" r="2.0" fill="#fff" stroke="#c27c0e" stroke-width="0.45"/>
 <path d="M293.59,72.69 L296.41,75.51 M296.41,72.69 L293.59,75.51" stroke="#c27c0e" stroke-width="0.4"/>
-<text x="301.00" y="75.00" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">светильник; пунктир — от какого</text>
-<text x="301.00" y="78.60" font-size="2.4" fill="#5b646b" text-anchor="start" font-weight="400">выключателя он включается</text>
-<polygon points="293.65,80.90 296.35,80.90 295.00,83.20" fill="#2d6cdf"/>
-<text x="301.00" y="82.80" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">интернет LAN (витая пара FTP 5e)</text>
-<rect x="292.00" y="85.00" width="6" height="2.2" fill="#dceefa" stroke="#3d8fd1" stroke-width="0.3"/>
-<text x="301.00" y="87.00" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">кондиционер, h 2,4 м; рядом его</text>
-<text x="301.00" y="90.60" font-size="2.4" fill="#5b646b" text-anchor="start" font-weight="400">розетка, к нар. блоку — трасса</text>
-<circle cx="295.00" cy="93.90" r="1.3" fill="#fff" stroke="#6c3fc4" stroke-width="0.45"/>
-<text x="295.00" y="94.55" font-size="1.8" fill="#6c3fc4" text-anchor="middle" font-weight="700">В</text>
-<text x="301.00" y="94.80" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">вентиляция «СамВент»</text>
-<text x="292.00" y="101.50" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ВЫСОТЫ ОТ ЧИСТОГО ПОЛА</text>
-<text x="292.00" y="106.30" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">30 — обычные розетки · 70 — у кровати</text>
-<text x="292.00" y="110.30" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">90 — над письменным столом</text>
-<text x="292.00" y="114.30" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">110 — над столешницей кухни, за ТВ, в санузле</text>
-<text x="292.00" y="118.30" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">выключатели — 90 см, 10–15 см от проёма</text>
-<text x="292.00" y="124.80" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ЩИТ — ЛИНИИ (НА ОДНУ ПОЛОВИНУ ДОМА)</text>
-<text x="356.00" y="129.40" font-size="2.3" fill="#5b646b" text-anchor="start" font-weight="700">мм²</text>
-<text x="368.00" y="129.40" font-size="2.3" fill="#5b646b" text-anchor="start" font-weight="700">автомат</text>
-<text x="292.00" y="133.40" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">1.</text>
-<text x="297.00" y="133.40" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Свет 1-го этажа</text>
-<text x="356.00" y="133.40" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">1,5</text>
-<text x="368.00" y="133.40" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">10 А</text>
-<text x="292.00" y="137.10" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">2.</text>
-<text x="297.00" y="137.10" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Свет 2-го этажа</text>
-<text x="356.00" y="137.10" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">1,5</text>
-<text x="368.00" y="137.10" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">10 А</text>
-<text x="292.00" y="140.80" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">3.</text>
-<text x="297.00" y="140.80" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Розетки кухни</text>
-<text x="356.00" y="140.80" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
-<text x="368.00" y="140.80" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А, УЗО</text>
-<text x="292.00" y="144.50" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">4.</text>
-<text x="297.00" y="144.50" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Варочная панель*</text>
-<text x="356.00" y="144.50" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">6</text>
-<text x="368.00" y="144.50" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">32 А</text>
-<text x="292.00" y="148.20" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">5.</text>
-<text x="297.00" y="148.20" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Духовка</text>
-<text x="356.00" y="148.20" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
-<text x="368.00" y="148.20" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А</text>
-<text x="292.00" y="151.90" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">6.</text>
-<text x="297.00" y="151.90" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Посудомойка</text>
-<text x="356.00" y="151.90" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
-<text x="368.00" y="151.90" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А, УЗО</text>
-<text x="292.00" y="155.60" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">7.</text>
-<text x="297.00" y="155.60" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Холодильник</text>
-<text x="356.00" y="155.60" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
-<text x="368.00" y="155.60" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А</text>
-<text x="292.00" y="159.30" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">8.</text>
-<text x="297.00" y="159.30" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Стирка + сушка</text>
-<text x="356.00" y="159.30" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
-<text x="368.00" y="159.30" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А, УЗО</text>
-<text x="292.00" y="163.00" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">9.</text>
-<text x="297.00" y="163.00" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Розетки 1-го этажа</text>
-<text x="356.00" y="163.00" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
-<text x="368.00" y="163.00" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А, УЗО</text>
-<text x="292.00" y="166.70" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">10.</text>
-<text x="297.00" y="166.70" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Розетки 2-го этажа</text>
-<text x="356.00" y="166.70" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
-<text x="368.00" y="166.70" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А, УЗО</text>
-<text x="292.00" y="170.40" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">11.</text>
-<text x="297.00" y="170.40" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Санузлы (IP44)</text>
-<text x="356.00" y="170.40" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
-<text x="368.00" y="170.40" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А, УЗО</text>
-<text x="292.00" y="174.10" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">12.</text>
-<text x="297.00" y="174.10" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Кондиционеры — 3 линии</text>
-<text x="356.00" y="174.10" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
-<text x="368.00" y="174.10" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А</text>
-<text x="292.00" y="177.80" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">13.</text>
-<text x="297.00" y="177.80" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Вентиляция «СамВент»</text>
-<text x="356.00" y="177.80" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">1,5</text>
-<text x="368.00" y="177.80" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">10 А</text>
-<text x="292.00" y="181.50" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">14.</text>
-<text x="297.00" y="181.50" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Улица и котёл</text>
-<text x="356.00" y="181.50" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
-<text x="368.00" y="181.50" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А, УЗО</text>
-<text x="292.00" y="185.20" font-size="2.35" fill="#5b646b" text-anchor="start" font-weight="400">УЗО = дифавтомат 30 мА. * если варочная газовая —</text>
-<text x="292.00" y="188.60" font-size="2.35" fill="#5b646b" text-anchor="start" font-weight="400">линия 4 не нужна. Кабель — ВВГнг(А)-LS, медь.</text>
-<text x="292.00" y="194.10" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ВАЖНО</text>
-<text x="292.00" y="198.90" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Штробы — только вертикально и горизонтально.</text>
-<text x="292.00" y="202.90" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• До штукатурки сфотографируйте все стены</text>
-<text x="292.00" y="206.90" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   с рулеткой — потом не пробьёте кабель.</text>
-<text x="292.00" y="210.90" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• В санузлах розетки — не ближе 60 см от ванны.</text>
-<text x="292.00" y="214.90" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Конд.: заложить трассу (медь, дренаж, кабель)</text>
-<text x="292.00" y="218.90" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   от внутреннего блока до наружного.</text>
-<text x="292.00" y="222.90" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• LAN тянуть от СЩ (холл 1-го эт.) к каждому ▲.</text></svg>
+<text x="301.00" y="75.00" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">люстра / светильник; пунктир — от</text>
+<text x="301.00" y="78.60" font-size="2.4" fill="#5b646b" text-anchor="start" font-weight="400">какого выключателя он включается</text>
+<circle cx="293.40" cy="81.90" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="293.40" cy="81.90" r="0.35" fill="#c27c0e"/>
+<circle cx="296.60" cy="81.90" r="0.95" fill="#fff" stroke="#c27c0e" stroke-width="0.4"/>
+<circle cx="296.60" cy="81.90" r="0.35" fill="#c27c0e"/>
+<text x="301.00" y="82.80" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">точечные светильники (споты)</text>
+<polyline points="291.80,86.10 298.20,86.10" fill="none" stroke="#e0a100" stroke-width="0.55" stroke-dasharray="2.2 0.8" stroke-linejoin="round"/>
+<text x="301.00" y="87.00" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">светодиодная лента (подсветка)</text>
+<polygon points="293.65,89.30 296.35,89.30 295.00,91.60" fill="#2d6cdf"/>
+<text x="301.00" y="91.20" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">интернет LAN (витая пара FTP 5e)</text>
+<rect x="292.00" y="93.40" width="6" height="2.2" fill="#dceefa" stroke="#3d8fd1" stroke-width="0.3"/>
+<text x="301.00" y="95.40" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">кондиционер, h 2,4 м; рядом его</text>
+<text x="301.00" y="99.00" font-size="2.4" fill="#5b646b" text-anchor="start" font-weight="400">розетка, к нар. блоку — трасса</text>
+<circle cx="295.00" cy="102.30" r="1.3" fill="#fff" stroke="#6c3fc4" stroke-width="0.45"/>
+<text x="295.00" y="102.95" font-size="1.8" fill="#6c3fc4" text-anchor="middle" font-weight="700">В</text>
+<text x="301.00" y="103.20" font-size="2.7" fill="#1c2228" text-anchor="start" font-weight="400">вентиляция «СамВент»</text>
+<text x="292.00" y="109.90" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">СВЕТ — СКОЛЬКО КЛАВИШ</text>
+<text x="292.00" y="114.70" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">Спальни — 2 клавиши: 1 люстра, 2 споты.</text>
+<text x="292.00" y="118.70" font-size="2.45" fill="#5b646b" text-anchor="start" font-weight="400">Под споты — потолок из гипсокартона</text>
+<text x="292.00" y="122.20" font-size="2.45" fill="#5b646b" text-anchor="start" font-weight="400">или натяжной (опуск 8–10 см).</text>
+<text x="292.00" y="128.70" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ВЫСОТЫ ОТ ЧИСТОГО ПОЛА</text>
+<text x="292.00" y="133.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">30 — обычные розетки · 70 — у кровати</text>
+<text x="292.00" y="137.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">90 — над письменным столом</text>
+<text x="292.00" y="141.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">110 — над столешницей кухни, за ТВ, в санузле</text>
+<text x="292.00" y="145.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">выключатели — 90 см, 10–15 см от проёма</text>
+<text x="292.00" y="152.00" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ЩИТ — ЛИНИИ (НА ОДНУ ПОЛОВИНУ ДОМА)</text>
+<text x="356.00" y="156.60" font-size="2.3" fill="#5b646b" text-anchor="start" font-weight="700">мм²</text>
+<text x="368.00" y="156.60" font-size="2.3" fill="#5b646b" text-anchor="start" font-weight="700">автомат</text>
+<text x="292.00" y="160.60" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">1.</text>
+<text x="297.00" y="160.60" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Свет 1-го этажа</text>
+<text x="356.00" y="160.60" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">1,5</text>
+<text x="368.00" y="160.60" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">10 А</text>
+<text x="292.00" y="164.30" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">2.</text>
+<text x="297.00" y="164.30" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Свет 2-го этажа</text>
+<text x="356.00" y="164.30" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">1,5</text>
+<text x="368.00" y="164.30" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">10 А</text>
+<text x="292.00" y="168.00" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">3.</text>
+<text x="297.00" y="168.00" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Розетки кухни</text>
+<text x="356.00" y="168.00" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
+<text x="368.00" y="168.00" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А, УЗО</text>
+<text x="292.00" y="171.70" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">4.</text>
+<text x="297.00" y="171.70" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Варочная панель*</text>
+<text x="356.00" y="171.70" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">6</text>
+<text x="368.00" y="171.70" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">32 А</text>
+<text x="292.00" y="175.40" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">5.</text>
+<text x="297.00" y="175.40" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Духовка</text>
+<text x="356.00" y="175.40" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
+<text x="368.00" y="175.40" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А</text>
+<text x="292.00" y="179.10" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">6.</text>
+<text x="297.00" y="179.10" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Посудомойка</text>
+<text x="356.00" y="179.10" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
+<text x="368.00" y="179.10" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А, УЗО</text>
+<text x="292.00" y="182.80" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">7.</text>
+<text x="297.00" y="182.80" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Холодильник</text>
+<text x="356.00" y="182.80" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
+<text x="368.00" y="182.80" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А</text>
+<text x="292.00" y="186.50" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">8.</text>
+<text x="297.00" y="186.50" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Стирка + сушка</text>
+<text x="356.00" y="186.50" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
+<text x="368.00" y="186.50" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А, УЗО</text>
+<text x="292.00" y="190.20" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">9.</text>
+<text x="297.00" y="190.20" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Розетки 1-го этажа</text>
+<text x="356.00" y="190.20" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
+<text x="368.00" y="190.20" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А, УЗО</text>
+<text x="292.00" y="193.90" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">10.</text>
+<text x="297.00" y="193.90" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Розетки 2-го этажа</text>
+<text x="356.00" y="193.90" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
+<text x="368.00" y="193.90" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А, УЗО</text>
+<text x="292.00" y="197.60" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">11.</text>
+<text x="297.00" y="197.60" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Санузлы (IP44)</text>
+<text x="356.00" y="197.60" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
+<text x="368.00" y="197.60" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А, УЗО</text>
+<text x="292.00" y="201.30" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">12.</text>
+<text x="297.00" y="201.30" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Кондиционеры — 3 линии</text>
+<text x="356.00" y="201.30" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
+<text x="368.00" y="201.30" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А</text>
+<text x="292.00" y="205.00" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">13.</text>
+<text x="297.00" y="205.00" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Вентиляция «СамВент»</text>
+<text x="356.00" y="205.00" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">1,5</text>
+<text x="368.00" y="205.00" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">10 А</text>
+<text x="292.00" y="208.70" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">14.</text>
+<text x="297.00" y="208.70" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">Улица и котёл</text>
+<text x="356.00" y="208.70" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">2,5</text>
+<text x="368.00" y="208.70" font-size="2.6" fill="#1c2228" text-anchor="start" font-weight="400">16 А, УЗО</text>
+<text x="292.00" y="212.40" font-size="2.35" fill="#5b646b" text-anchor="start" font-weight="400">УЗО = дифавтомат 30 мА. * если варочная газовая —</text>
+<text x="292.00" y="215.80" font-size="2.35" fill="#5b646b" text-anchor="start" font-weight="400">линия 4 не нужна. Кабель — ВВГнг(А)-LS, медь.</text>
+<text x="292.00" y="221.30" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ВАЖНО</text>
+<text x="292.00" y="226.10" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Штробы — только вертикально и горизонтально.</text>
+<text x="292.00" y="230.10" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• До штукатурки сфотографируйте все стены</text>
+<text x="292.00" y="234.10" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   с рулеткой — потом не пробьёте кабель.</text>
+<text x="292.00" y="238.10" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• В санузлах розетки — не ближе 60 см от ванны.</text>
+<text x="292.00" y="242.10" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Конд.: заложить трассу (медь, дренаж, кабель)</text>
+<text x="292.00" y="246.10" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   от внутреннего блока до наружного.</text>
+<text x="292.00" y="250.10" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• LAN тянуть от СЩ (холл 1-го эт.) к каждому ▲.</text></svg>

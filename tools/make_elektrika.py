@@ -73,7 +73,6 @@ FLOORS = {
             # столовая
             ("стол", [1700, 2700, 8400, 10000], "furn"),
             # гостиная
-            ("диван", [3250, 4200, 1300, 3700], "furn"),
             ("ТВ", [200, 600, 1700, 3300], "furn"),
             # комната
             ("кровать 160", [12475, 14475, 8700, 10300], "furn"),
@@ -99,7 +98,9 @@ FLOORS = {
             (200, 2150, "E", 30, "n", 2, None),
             (200, 2500, "E", 110, "n", 1, None),
             (4200, 1150, "W", 30, "n", 2, None),
-            (4200, 3850, "W", 30, "n", 1, None),
+            (4200, 3500, "W", 30, "n", 2, None),
+            (200, 5300, "E", 30, "n", 2, None),
+            (3700, 200, "N", 30, "n", 2, None),
             # холл
             (7400, 7000, "N", 30, "n", 1, None),
             # ванная
@@ -119,14 +120,17 @@ FLOORS = {
                    "холл1": (6600, 7600, "c"), "холл2": (9700, 8150, "c"), "лест": (6550, 12000, "w"),
                    "тамб": (5725, 5600, "c"), "улица": (7600, 6600, "o"), "двор": (5450, 12400, "o"),
                    "су": (9300, 9560, "c"), "ванн": (9900, 11200, "c"), "комн": (12690, 9600, "c")},
+        "spots": {"зал_с": [(900, 1100), (3500, 1100), (3500, 3400), (3500, 5700), (900, 5700), (900, 3400)],
+                  "комн_с": [(11600, 7700), (13800, 7700), (13800, 11300), (11600, 11300)]},
+        "strips": {"зал_л": [(450, 450), (3950, 450), (3950, 6630), (450, 6630), (450, 450)]},
         "switches": [
-            (4200, 4400, "W", 1, False, ["гост"]),
+            (4200, 4400, "W", 3, False, ["гост", "зал_с", "зал_л"]),
             (3950, 7000, "N", 1, False, ["стол"]),
             (4200, 12200, "W", 1, False, ["кух"]),
             (6500, 7000, "N", 2, True, ["холл1", "холл2", "лест"]),
             (4700, 6600, "S", 2, False, ["тамб", "улица"]),
             (9250, 8800, "S", 2, False, ["су", "ванн"]),
-            (10900, 8350, "E", 1, False, ["комн"]),
+            (10900, 8350, "E", 2, False, ["комн", "комн_с"]),
             (5950, 12000, "S", 1, False, ["двор"]),
         ],
         "ac": [((650, 200), "N", [250, 1050, -700, -400], "на фасад"),
@@ -182,14 +186,18 @@ FLOORS = {
                    "кор": (3600, 6400, "c"), "холл": (5600, 6200, "c"), "холл2": (9900, 8100, "c"),
                    "лест": (6550, 12000, "w"), "дет1": (2200, 10900, "c"), "суо": (10400, 10200, "c"),
                    "дет2": (12940, 9800, "c")},
+        "spots": {"род_с": [(800, 800), (3600, 800), (3600, 3900), (800, 3900)],
+                  "дет1_с": [(800, 9500), (3600, 9500), (3600, 12800), (800, 12800)],
+                  "дет2_с": [(12000, 7700), (13900, 7700), (13900, 11300), (12000, 11300)]},
+        "strips": {},
         "switches": [
-            (3050, 4855, "S", 1, False, ["род"]),
+            (3050, 4855, "S", 2, False, ["род", "род_с"]),
             (1750, 4855, "S", 1, False, ["су"]),
             (3000, 8150, "E", 1, False, ["клад"]),
             (7000, 7000, "N", 3, True, ["кор", "холл", "холл2", "лест"]),
-            (3050, 8520, "N", 1, False, ["дет1"]),
+            (3050, 8520, "N", 2, False, ["дет1", "дет1_с"]),
             (9300, 9180, "S", 1, False, ["суо"]),
-            (11400, 8350, "E", 1, False, ["дет2"]),
+            (11400, 8350, "E", 2, False, ["дет2", "дет2_с"]),
         ],
         "ac": [((3700, 200), "N", [3300, 4100, -700, -400], "на фасад"),
                ((2100, 13400), "S", [4650, 5050, 12450, 13250], "во дворик"),
@@ -264,6 +272,16 @@ def switch_sym(x, y, side, keys, two_way):
 def light_pos(L):
     x, y, kind = L
     return X(x), Y(y), kind
+
+
+def spot_sym(px, py):
+    return [f'<circle cx="{px:.2f}" cy="{py:.2f}" r="0.95" fill="#fff" stroke="{C["light"]}" stroke-width="0.4"/>',
+            f'<circle cx="{px:.2f}" cy="{py:.2f}" r="0.35" fill="{C["light"]}"/>']
+
+
+def strip_line(pp):
+    return (f'<polyline points="{" ".join(f"{a:.2f},{b:.2f}" for a, b in pp)}" fill="none" stroke="#e0a100" '
+            f'stroke-width="0.55" stroke-dasharray="2.2 0.8" stroke-linejoin="round"/>')
 
 
 def light_sym(px, py, kind, r=2.0):
@@ -394,16 +412,33 @@ def plan_svg(floor):
     # связи выключатель → свет (пунктир)
     lights = F["lights"]
     links, syms = [], []
+    spots, strips = F.get("spots", {}), F.get("strips", {})
     for x, y, side, keys, tw, ids in F["switches"]:
         s, (cx, cy) = switch_sym(x, y, side, keys, tw)
         syms += s
         for i in ids:
-            lx, ly, kind = light_pos(lights[i])
-            if kind in ("w", "o"):
-                lx, ly = wall_light_center(lights[i])
+            if i in spots or i in strips:
+                pts = [(X(a), Y(b)) for a, b in (spots.get(i) or strips[i])]
+                lx, ly = min(pts, key=lambda q: (q[0] - cx) ** 2 + (q[1] - cy) ** 2)
+            else:
+                lx, ly, kind = light_pos(lights[i])
+                if kind in ("w", "o"):
+                    lx, ly = wall_light_center(lights[i])
             links.append(f'<line x1="{cx:.2f}" y1="{cy:.2f}" x2="{lx:.2f}" y2="{ly:.2f}" stroke="{C["light"]}" '
                          f'stroke-width="0.25" stroke-dasharray="0.9 0.6"/>')
     o += links
+    for pts in strips.values():
+        o.append(strip_line([(X(a), Y(b)) for a, b in pts]))
+    for pts in spots.values():
+        pp = [(X(a), Y(b)) for a, b in pts]
+        o.append(f'<polyline points="{" ".join(f"{a:.2f},{b:.2f}" for a, b in pp)}" fill="none" stroke="{C["light"]}" '
+                 f'stroke-width="0.2" stroke-dasharray="0.5 0.6"/>')
+        for a, b in pp:
+            o += spot_sym(a, b)
+    if floor == 1:
+        for t, (a, b) in (("1 люстра", (2200, 3300)), ("2 споты", (3500, 1100)), ("3 лента", (2200, 6630))):
+            dy = -3.0 if t.startswith("1") else (3.6 if t.startswith("3") else -2.4)
+            o.append(txt(X(a), Y(b) + dy, t, 1.8, C["light"], "middle", 700, halo=True))
     for key, L in lights.items():
         px, py, kind = light_pos(L)
         if kind in ("w", "o"):
@@ -507,8 +542,10 @@ def panel(floor):
     item(lambda cx, cy: switch_sym_at(cx, cy, 2, False), "выключатель (чёрточки = клавиши)")
     item(lambda cx, cy: switch_sym_at(cx, cy, 2, True), "проходной (свет лестницы",
          "включается с 1-го и 2-го этажа)")
-    item(lambda cx, cy: light_sym(cx, cy, "c"), "светильник; пунктир — от какого",
-         "выключателя он включается")
+    item(lambda cx, cy: light_sym(cx, cy, "c"), "люстра / светильник; пунктир — от",
+         "какого выключателя он включается")
+    item(lambda cx, cy: spot_sym(cx - 1.6, cy) + spot_sym(cx + 1.6, cy), "точечные светильники (споты)")
+    item(lambda cx, cy: [strip_line([(cx - 3.2, cy), (cx + 3.2, cy)])], "светодиодная лента (подсветка)")
     item(lambda cx, cy: [f'<polygon points="{cx - 1.35:.2f},{cy - 1:.2f} {cx + 1.35:.2f},{cy - 1:.2f} {cx:.2f},{cy + 1.3:.2f}" fill="{C["lan"]}"/>'],
          "интернет LAN (витая пара FTP 5e)")
     item(lambda cx, cy: [f'<rect x="{cx - 3:.2f}" y="{cy - 1.1:.2f}" width="6" height="2.2" fill="#dceefa" stroke="{C["ac"]}" stroke-width="0.3"/>'],
@@ -519,6 +556,15 @@ def panel(floor):
              "ЩР — электрощит, h 1,6 м")
         item(lambda cx, cy: [f'<rect x="{cx - 2:.2f}" y="{cy - 1.1:.2f}" width="4" height="2.2" fill="{C["lan"]}"/>'],
              "СЩ — щиток интернета (роутер)")
+    y += 2.5
+
+    h("СВЕТ — СКОЛЬКО КЛАВИШ")
+    if floor == 1:
+        line("Зал — 3 клавиши: 1 люстра, 2 споты,")
+        line("   3 лента по периметру потолка.")
+    line("Спальни — 2 клавиши: 1 люстра, 2 споты.")
+    line("Под споты" + (" и ленту" if floor == 1 else "") + " — потолок из гипсокартона", C["muted"], 2.45, 3.5)
+    line("или натяжной (опуск 8–10 см).", C["muted"], 2.45, 4.0)
     y += 2.5
 
     h("ВЫСОТЫ ОТ ЧИСТОГО ПОЛА")
