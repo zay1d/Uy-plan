@@ -143,7 +143,7 @@
 <text x="136.98" y="89.94" font-size="3.0" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">Лестница</text>
 <text x="204.92" y="215.50" font-size="3.4" fill="#9db48f" text-anchor="middle" font-weight="700">ДВОР</text>
 <text x="154.18" y="39.20" font-size="2.3" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">внутр. дворик</text>
-<text x="241.04" y="39.20" font-size="2.3" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">дворик / котельная</text>
+<text x="241.04" y="39.20" font-size="2.3" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">задний дворик</text>
 <line x1="94.76" y1="191.42" x2="62.16" y2="210.34" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="94.76" y1="191.42" x2="84.52" y2="208.62" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
 <line x1="94.76" y1="191.42" x2="92.26" y2="153.06" stroke="#c27c0e" stroke-width="0.25" stroke-dasharray="0.9 0.6"/>
@@ -286,8 +286,6 @@
 <text x="165.36" y="157.88" font-size="2.0" fill="#0f8a7e" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">50 улица IP65</text>
 <path d="M131.18,53.82 A1.5,1.5 0 0 1 134.18,53.82 Z" fill="#0f8a7e" stroke="#fff" stroke-width="0.25"/>
 <text x="132.68" y="50.92" font-size="2.0" fill="#0f8a7e" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">50 улица IP65</text>
-<path d="M213.74,53.82 A1.5,1.5 0 0 1 216.74,53.82 Z" fill="#d0342c" stroke="#fff" stroke-width="0.25"/>
-<text x="215.24" y="50.92" font-size="2.0" fill="#d0342c" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">120 котёл</text>
 <polygon points="28.06,219.43 28.06,216.73 30.36,218.08" fill="#2d6cdf" stroke="#fff" stroke-width="0.2"/>
 <text x="30.76" y="218.78" font-size="1.9" fill="#2d6cdf" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">110</text>
 <polygon points="212.10,101.61 212.10,98.91 214.40,100.26" fill="#2d6cdf" stroke="#fff" stroke-width="0.2"/>
@@ -300,14 +298,16 @@
 <rect x="234.93" y="60.70" width="13.76" height="3.96" fill="#dceefa" stroke="#3d8fd1" stroke-width="0.35"/>
 <text x="241.81" y="63.33" font-size="1.7" fill="#3d8fd1" text-anchor="middle" font-weight="700">конд. 240</text>
 <path d="M251.23,60.70 A1.5,1.5 0 0 1 248.23,60.70 Z" fill="#d0342c" stroke="#fff" stroke-width="0.25"/>
-<rect x="234.93" y="47.80" width="13.76" height="5.16" fill="#fff" stroke="#3d8fd1" stroke-width="0.3" stroke-dasharray="0.8 0.5"/>
-<text x="241.81" y="50.98" font-size="1.6" fill="#3d8fd1" text-anchor="middle" font-weight="600">нар. блок</text>
+<rect x="210.94" y="47.80" width="13.76" height="5.16" fill="#fff" stroke="#3d8fd1" stroke-width="0.3" stroke-dasharray="0.8 0.5"/>
+<text x="217.82" y="50.98" font-size="1.6" fill="#3d8fd1" text-anchor="middle" font-weight="600">нар. блок</text>
 <rect x="193.74" y="144.29" width="6.88" height="2.41" fill="#1c2228" stroke="none" stroke-width="0"/>
 <text x="197.18" y="146.20" font-size="1.9" fill="#fff" text-anchor="middle" font-weight="700">ЩР</text>
 <rect x="202.17" y="144.29" width="4.47" height="2.41" fill="#2d6cdf" stroke="none" stroke-width="0"/>
 <text x="204.40" y="146.20" font-size="1.9" fill="#fff" text-anchor="middle" font-weight="700">СЩ</text>
 <rect x="143.62" y="144.40" width="2.2" height="2.2" fill="#2d6cdf"/>
 <text x="144.72" y="143.30" font-size="1.8" fill="#2d6cdf" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">домофон 150</text>
+<rect x="205.11" y="119.80" width="2.2" height="2.2" fill="#2d6cdf"/>
+<text x="206.21" y="118.70" font-size="1.8" fill="#2d6cdf" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">термостат 150</text>
 <circle cx="179.98" cy="68.44" r="1.3" fill="#fff" stroke="#6c3fc4" stroke-width="0.45"/>
 <text x="179.98" y="69.09" font-size="1.8" fill="#6c3fc4" text-anchor="middle" font-weight="700">В</text>
 <text x="179.98" y="72.44" font-size="1.8" fill="#6c3fc4" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.8" stroke-linejoin="round">питание вентилятора</text>
@@ -400,6 +400,7 @@
 <text x="292.00" y="207.70" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">УЧЕСТЬ</text>
 <text x="292.00" y="212.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Наружные блоки кондиционеров — не на стены</text>
 <text x="292.00" y="216.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   по границе соседей (левая и северная).</text>
-<text x="292.00" y="220.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Котёл — через стабилизатор, своя линия.</text>
-<text x="292.00" y="224.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Дверь в ванную на кирпичном плане не видна —</text>
-<text x="292.00" y="228.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   выключатель стоит в холле, уточните по месту.</text></svg>
+<text x="292.00" y="220.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Котёл в подвале: своя линия, стабилизатор,</text>
+<text x="292.00" y="224.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   кабель к термостату, датчики газа и CO.</text>
+<text x="292.00" y="228.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Дверь в ванную на кирпичном плане не видна —</text>
+<text x="292.00" y="232.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   выключатель стоит в холле, уточните по месту.</text></svg>

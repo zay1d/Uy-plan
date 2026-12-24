@@ -813,8 +813,8 @@
 <text class="sub" x="17910" y="7800" text-anchor="middle">17.9 м²</text>
 <text class="name" x="8950" y="4050" text-anchor="middle">Внутр. дворик (открыт)</text>
 <text class="name" x="23050" y="4050" text-anchor="middle">Внутр. дворик (открыт)</text>
-<text class="name" x="14000" y="4050" text-anchor="middle">Дворик / котельная</text>
-<text class="name" x="18000" y="4050" text-anchor="middle">Дворик / котельная</text>
+<text class="name" x="14000" y="4050" text-anchor="middle">Задний дворик</text>
+<text class="name" x="18000" y="4050" text-anchor="middle">Задний дворик</text>
 <text class="name" x="16250" y="14200" text-anchor="middle">Двор (открытый)</text>
 <g class="dim"><line x1="1195" y1="18300" x2="31305" y2="18300"/><line x1="1105" y1="18390" x2="1285" y2="18210"/><line x1="31215" y1="18390" x2="31395" y2="18210"/><text x="16250.0" y="18230" text-anchor="middle">3011 см (по наружным стенам)</text></g>
 <g class="dim"><line x1="500" y1="17400" x2="500" y2="3400"/><line x1="410" y1="17490" x2="590" y2="17310"/><line x1="410" y1="3490" x2="590" y2="3310"/><text x="430" y="10400.0" text-anchor="middle" transform="rotate(-90 430 10400.0)">1400 см</text></g>

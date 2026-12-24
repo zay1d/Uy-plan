@@ -72,8 +72,8 @@
 <text x="170.00" y="178.10" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Над окном (2,65 м) или сбоку (2,1 м), рядом с батареей.</text>
 <text x="170.00" y="182.00" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Не над кроватью: зимой из него идёт холод.</text>
 <text x="170.00" y="185.90" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Забор — не у выброса, дымохода, мусора и машин.</text>
-<text x="170.00" y="189.80" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Комната 1 эт.: сзади котельный дворик, поэтому клапаны спереди.</text>
-<text x="170.00" y="193.70" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   Если котёл в другом месте — один клапан перенести на заднюю стену.</text>
+<text x="170.00" y="189.80" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Комната 1 эт.: по клапану спереди и сзади — насквозь.</text>
+<text x="170.00" y="193.70" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   Задний дворик за ней не застраивать в закрытую комнату.</text>
 <text x="170.00" y="199.60" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ЧТО ЭТО ДАЁТ (расчёт)</text>
 <text x="170.00" y="204.10" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">CO₂ за ночь при закрытой двери: 2 человека ≈ 750, 1 — ≈ 600 ppm.</text>
 <text x="170.00" y="208.00" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">Норма комфорта — до 1000 ppm.</text>
@@ -81,11 +81,15 @@
 <text x="170.00" y="215.80" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">при 0° ≈ 3,5 кВт. Заложить в котёл и батареи.</text>
 <text x="170.00" y="219.70" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">Щель 2 см почти не мешает (≈3 Па), щель 1 см — уже ≈11 Па.</text>
 <text x="170.00" y="225.60" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ОБЯЗАТЕЛЬНО</text>
-<text x="170.00" y="230.10" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Котёл — только с закрытой камерой + датчик CO. Его дымоход</text>
-<text x="170.00" y="234.00" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   вывести выше кровли, иначе клапаны засосут дым.</text>
-<text x="170.00" y="237.90" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Кухонный зонт — угольный (рециркуляция). Зонт с трубой</text>
-<text x="170.00" y="241.80" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   на улицу опрокинет тягу, если не открыть окно.</text>
-<text x="170.00" y="245.70" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Кухня открыта к лестнице: чтобы запах не шёл наверх,</text>
-<text x="170.00" y="249.60" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   нужна дверь или перегородка.</text>
-<text x="170.00" y="253.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Окна плотные, иначе воздух пойдёт мимо клапанов.</text>
+<text x="170.00" y="230.10" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Котёл в подвале — только природный газ, не баллоны:</text>
+<text x="170.00" y="234.00" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   баллонный газ тяжелее воздуха и копится внизу.</text>
+<text x="170.00" y="237.90" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Котёл с закрытой камерой, дымоход — выше кровли.</text>
+<text x="170.00" y="241.80" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   Датчик CO, датчик газа под потолком, клапан-отсекатель.</text>
+<text x="170.00" y="245.70" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Подвал: плотная дверь и своя вентиляция, иначе</text>
+<text x="170.00" y="249.60" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   вентиляторы потянут воздух из подвала в дом.</text>
+<text x="170.00" y="253.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Кухонный зонт — угольный (рециркуляция). Зонт с трубой</text>
+<text x="170.00" y="257.40" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   на улицу опрокинет тягу, если не открыть окно.</text>
+<text x="170.00" y="261.30" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Кухня открыта к лестнице: чтобы запах не шёл наверх,</text>
+<text x="170.00" y="265.20" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">   нужна дверь или перегородка.</text>
+<text x="170.00" y="269.10" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• Окна плотные, иначе воздух пойдёт мимо клапанов.</text>
 </svg>
