@@ -5,37 +5,37 @@
 <rect x="6" y="6" width="408" height="285" fill="none" stroke="#c8cdd2" stroke-width="0.4"/>
 <line x1="283" y1="12" x2="283" y2="285" stroke="#dde1e4" stroke-width="0.4"/>
 <line x1="12" y1="148.5" x2="277" y2="148.5" stroke="#dde1e4" stroke-width="0.4"/>
-<text x="12.00" y="17.50" font-size="4.2" fill="#1c2228" text-anchor="start" font-weight="700">2-й ЭТАЖ — спальни</text><text x="98.00" y="17.50" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">подписи слева — правая половина такая же</text>
+<text x="12.00" y="17.50" font-size="4.2" fill="#1c2228" text-anchor="start" font-weight="700">2-й ЭТАЖ</text><text x="48.00" y="17.50" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">подписи слева — правая половина такая же</text>
 <rect x="55.00" y="89.94" width="176.30" height="55.04" fill="#eef4e8" stroke="none" stroke-width="0"/>
 <rect x="55.00" y="25.44" width="176.30" height="14.62" fill="#eef4e8" stroke="none" stroke-width="0"/>
 <text x="143.15" y="115.74" font-size="3.2" fill="#9db48f" text-anchor="middle" font-weight="700">ДВОР</text>
-<rect x="17.16" y="104.95" width="34.40" height="40.03" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="234.74" y="104.95" width="34.40" height="40.03" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="17.16" y="87.53" width="23.05" height="16.38" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="246.09" y="87.53" width="23.05" height="16.38" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="17.16" y="74.46" width="23.05" height="12.04" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="246.09" y="74.46" width="23.05" height="12.04" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="17.16" y="43.50" width="35.65" height="29.93" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="17.16" y="31.46" width="34.40" height="12.04" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="233.49" y="43.50" width="35.65" height="29.93" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="234.74" y="31.46" width="34.40" height="12.04" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="41.24" y="74.46" width="10.32" height="29.45" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="51.56" y="76.61" width="24.08" height="31.82" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="75.64" y="76.61" width="15.05" height="9.89" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="90.69" y="67.75" width="20.64" height="18.75" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="234.74" y="74.46" width="10.32" height="29.45" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="210.66" y="76.61" width="24.08" height="31.82" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="197.72" y="76.61" width="12.94" height="9.89" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="170.67" y="67.75" width="27.05" height="18.75" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="55.00" y="43.50" width="33.50" height="33.11" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="197.72" y="43.50" width="33.58" height="33.11" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="90.69" y="43.50" width="20.64" height="23.22" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="170.67" y="43.50" width="24.94" height="23.22" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="113.48" y="43.50" width="26.45" height="43.00" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="142.07" y="43.50" width="26.45" height="43.00" fill="#fbfaf6" stroke="none" stroke-width="0"/>
+<rect x="17.16" y="104.95" width="34.40" height="40.03" fill="#e2eefc" stroke="none" stroke-width="0"/>
+<rect x="234.74" y="104.95" width="34.40" height="40.03" fill="#e2eefc" stroke="none" stroke-width="0"/>
+<rect x="17.16" y="87.53" width="23.05" height="16.38" fill="#fde8d2" stroke="none" stroke-width="0"/>
+<rect x="246.09" y="87.53" width="23.05" height="16.38" fill="#fde8d2" stroke="none" stroke-width="0"/>
+<rect x="17.16" y="74.46" width="23.05" height="12.04" fill="#fde8d2" stroke="none" stroke-width="0"/>
+<rect x="246.09" y="74.46" width="23.05" height="12.04" fill="#fde8d2" stroke="none" stroke-width="0"/>
+<rect x="17.16" y="43.50" width="35.65" height="29.93" fill="#e2eefc" stroke="none" stroke-width="0"/>
+<rect x="17.16" y="31.46" width="34.40" height="12.04" fill="#e2eefc" stroke="none" stroke-width="0"/>
+<rect x="233.49" y="43.50" width="35.65" height="29.93" fill="#e2eefc" stroke="none" stroke-width="0"/>
+<rect x="234.74" y="31.46" width="34.40" height="12.04" fill="#e2eefc" stroke="none" stroke-width="0"/>
+<rect x="41.24" y="74.46" width="10.32" height="29.45" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="51.56" y="76.61" width="24.08" height="31.82" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="75.64" y="76.61" width="15.05" height="9.89" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="90.69" y="67.75" width="20.64" height="18.75" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="234.74" y="74.46" width="10.32" height="29.45" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="210.66" y="76.61" width="24.08" height="31.82" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="197.72" y="76.61" width="12.94" height="9.89" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="170.67" y="67.75" width="27.05" height="18.75" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="55.00" y="43.50" width="33.50" height="33.11" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="197.72" y="43.50" width="33.58" height="33.11" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="90.69" y="43.50" width="20.64" height="23.22" fill="#fde8d2" stroke="none" stroke-width="0"/>
+<rect x="170.67" y="43.50" width="24.94" height="23.22" fill="#fde8d2" stroke="none" stroke-width="0"/>
+<rect x="113.48" y="43.50" width="26.45" height="43.00" fill="#e2eefc" stroke="none" stroke-width="0"/>
+<rect x="142.07" y="43.50" width="26.45" height="43.00" fill="#e2eefc" stroke="none" stroke-width="0"/>
 <rect x="105.78" y="30.17" width="34.14" height="9.89" fill="#ececec" stroke="none" stroke-width="0"/>
 <rect x="142.07" y="30.17" width="34.19" height="9.89" fill="#ececec" stroke="none" stroke-width="0"/>
-<rect x="55.00" y="43.50" width="33.50" height="33.11" fill="#f1f0ec" stroke="#cfccc5" stroke-width="0.2"/>
+<rect x="55.00" y="43.50" width="33.50" height="33.11" fill="#f2f1ec" stroke="#cfccc5" stroke-width="0.2"/>
 <line x1="55.43" y1="73.34" x2="60.59" y2="73.34" stroke="#d6d3cc" stroke-width="0.2"/>
 <line x1="82.91" y1="73.34" x2="88.07" y2="73.34" stroke="#d6d3cc" stroke-width="0.2"/>
 <line x1="55.43" y1="70.07" x2="60.59" y2="70.07" stroke="#d6d3cc" stroke-width="0.2"/>
@@ -54,7 +54,7 @@
 <line x1="82.91" y1="50.47" x2="88.07" y2="50.47" stroke="#d6d3cc" stroke-width="0.2"/>
 <line x1="55.43" y1="47.20" x2="60.59" y2="47.20" stroke="#d6d3cc" stroke-width="0.2"/>
 <line x1="82.91" y1="47.20" x2="88.07" y2="47.20" stroke="#d6d3cc" stroke-width="0.2"/>
-<rect x="197.72" y="43.50" width="33.58" height="33.11" fill="#f1f0ec" stroke="#cfccc5" stroke-width="0.2"/>
+<rect x="197.72" y="43.50" width="33.58" height="33.11" fill="#f2f1ec" stroke="#cfccc5" stroke-width="0.2"/>
 <line x1="198.15" y1="73.34" x2="203.31" y2="73.34" stroke="#d6d3cc" stroke-width="0.2"/>
 <line x1="225.71" y1="73.34" x2="230.87" y2="73.34" stroke="#d6d3cc" stroke-width="0.2"/>
 <line x1="198.15" y1="70.07" x2="203.31" y2="70.07" stroke="#d6d3cc" stroke-width="0.2"/>
@@ -149,29 +149,30 @@
 <text x="183.14" y="57.69" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">С/у общий</text>
 <text x="126.72" y="63.28" font-size="3.1" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Детская</text>
 <text x="155.28" y="63.28" font-size="3.1" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Детская</text>
-<polyline points="34.36,132.94 35.48,109.72 35.48,99.40" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
-<polyline points="37.80,40.92 46.83,66.72 46.83,83.92 37.80,80.48" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
-<polyline points="129.82,51.24 120.36,75.32 106.60,80.48 101.01,62.42" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
-<polyline points="30.40,95.96 30.40,95.96 30.40,84.78 59.30,84.78 59.30,47.80 77.79,47.80" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="29.54,95.96 29.54,95.96 29.54,83.92 58.44,83.92 58.44,46.94 77.79,46.94" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="28.68,95.96 28.68,95.96 28.68,83.06 57.58,83.06 57.58,46.08 77.79,46.08" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="35.22,78.76 35.22,78.76 35.22,82.20 56.72,82.20 56.72,45.22 77.79,45.22" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="36.08,78.76 36.08,78.76 36.08,81.34 55.86,81.34 55.86,44.36 77.79,44.36" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="21.46,142.40 26.62,121.76 35.48,107.14 32.64,98.54" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="34.36,142.40 36.94,121.76 35.48,107.14" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="48.98,37.48 36.08,52.10 46.83,71.02 46.83,81.34 36.94,79.62" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="124.23,46.94 122.94,67.58 114.34,80.48 104.88,79.62 101.01,62.42" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="29.97,95.96 29.97,95.96 29.97,84.35 58.87,84.35 58.87,47.37 77.79,47.37" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="29.11,95.96 29.11,95.96 29.11,83.49 58.01,83.49 58.01,46.51 77.79,46.51" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="34.79,78.76 34.79,78.76 34.79,82.63 57.15,82.63 57.15,45.65 77.79,45.65" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="35.65,78.76 35.65,78.76 35.65,81.77 56.29,81.77 56.29,44.79 77.79,44.79" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="101.87,53.82 101.87,53.82 101.87,45.22 87.25,45.22" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="101.01,53.82 101.01,53.82 101.01,46.08 87.25,46.08" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="100.15,53.82 100.15,53.82 100.15,46.94 87.25,46.94" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="82.52,43.93 82.52,38.94" fill="none" stroke="#8a5a44" stroke-width="1.8" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#a-eha)"/>
+<polyline points="82.52,43.93 82.52,39.20 102.73,39.20 102.73,39.20" fill="none" stroke="#8a5a44" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="102.73" cy="39.20" r="1.6" fill="#fff" stroke="#8a5a44" stroke-width="0.7"/><circle cx="102.73" cy="39.20" r="0.55" fill="#8a5a44"/>
 <rect x="77.79" y="43.93" width="9.46" height="4.30" fill="#fff" stroke="#1c2228" stroke-width="0.4"/>
 <circle cx="82.52" cy="46.08" r="1.90" fill="#fff" stroke="#1c2228" stroke-width="0.35"/><path d="M82.52,46.08 q1.41,0.97 1.90,0.00 z" fill="#1c2228"/><path d="M82.52,46.08 q-1.54,0.74 -0.95,1.65 z" fill="#1c2228"/><path d="M82.52,46.08 q0.13,-1.70 -0.95,-1.65 z" fill="#1c2228"/>
 <rect x="26.78" y="94.06" width="3.8" height="3.8" fill="#fff" stroke="#e07b16" stroke-width="0.55"/><path d="M26.78,94.06 l3.8,3.8 M30.58,94.06 l-3.8,3.8" stroke="#e07b16" stroke-width="0.45"/>
 <rect x="32.46" y="76.86" width="3.8" height="3.8" fill="#fff" stroke="#e07b16" stroke-width="0.55"/><path d="M32.46,76.86 l3.8,3.8 M36.26,76.86 l-3.8,3.8" stroke="#e07b16" stroke-width="0.45"/>
 <rect x="99.11" y="51.92" width="3.8" height="3.8" fill="#fff" stroke="#e07b16" stroke-width="0.55"/><path d="M99.11,51.92 l3.8,3.8 M102.91,51.92 l-3.8,3.8" stroke="#e07b16" stroke-width="0.45"/>
 <line x1="21.46" y1="144.98" x2="21.46" y2="139.48" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="21.46" cy="144.98" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="21.46" y="145.73" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
-<line x1="47.26" y1="144.98" x2="47.26" y2="139.48" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="47.26" cy="144.98" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="47.26" y="145.73" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
+<line x1="34.36" y1="144.98" x2="34.36" y2="139.48" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="34.36" cy="144.98" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="34.36" y="145.73" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
 <line x1="51.56" y1="37.91" x2="46.06" y2="37.91" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="51.56" cy="37.91" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="51.56" y="38.66" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
 <line x1="51.56" y1="33.61" x2="46.06" y2="33.61" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="51.56" cy="33.61" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="51.56" y="34.36" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
-<line x1="136.49" y1="86.50" x2="136.49" y2="81.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="136.49" cy="86.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="136.49" y="87.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
-<line x1="136.49" y1="43.50" x2="136.49" y2="49.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="136.49" cy="43.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="136.49" y="44.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
+<line x1="119.93" y1="43.50" x2="119.93" y2="49.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="119.93" cy="43.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="119.93" y="44.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
+<line x1="128.53" y1="43.50" x2="128.53" y2="49.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="128.53" cy="43.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="128.53" y="44.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
 <line x1="33.28" y1="104.43" x2="37.68" y2="104.43" stroke="#2e9e55" stroke-width="0.9"/>
 <line x1="44.63" y1="104.43" x2="49.03" y2="104.43" stroke="#2e9e55" stroke-width="0.9"/>
 <line x1="44.63" y1="73.94" x2="49.03" y2="73.94" stroke="#2e9e55" stroke-width="0.9"/>
@@ -182,29 +183,30 @@
 <polyline points="78.22,86.50 78.22,86.50" fill="none" stroke="#6c3fc4" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0.7"/>
 <circle cx="75.19" cy="46.08" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="75.19" y="46.83" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">1</text>
 <circle cx="78.22" cy="83.10" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="78.22" y="83.85" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">2</text>
-<polyline points="251.94,132.94 250.82,109.72 250.82,99.40" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
-<polyline points="248.50,40.92 239.47,66.72 239.47,83.92 248.50,80.48" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
-<polyline points="152.18,51.24 161.64,75.32 175.40,80.48 180.99,62.42" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
-<polyline points="255.90,95.96 255.90,95.96 255.90,84.78 227.00,84.78 227.00,47.80 208.51,47.80" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="256.76,95.96 256.76,95.96 256.76,83.92 227.86,83.92 227.86,46.94 208.51,46.94" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="257.62,95.96 257.62,95.96 257.62,83.06 228.72,83.06 228.72,46.08 208.51,46.08" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="251.08,78.76 251.08,78.76 251.08,82.20 229.58,82.20 229.58,45.22 208.51,45.22" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="250.22,78.76 250.22,78.76 250.22,81.34 230.44,81.34 230.44,44.36 208.51,44.36" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="264.84,142.40 259.68,121.76 250.82,107.14 253.66,98.54" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="251.94,142.40 249.36,121.76 250.82,107.14" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="237.32,37.48 250.22,52.10 239.47,71.02 239.47,81.34 249.36,79.62" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="157.77,46.94 159.06,67.58 167.66,80.48 177.12,79.62 180.99,62.42" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="256.33,95.96 256.33,95.96 256.33,84.35 227.43,84.35 227.43,47.37 208.51,47.37" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="257.19,95.96 257.19,95.96 257.19,83.49 228.29,83.49 228.29,46.51 208.51,46.51" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="251.51,78.76 251.51,78.76 251.51,82.63 229.15,82.63 229.15,45.65 208.51,45.65" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="250.65,78.76 250.65,78.76 250.65,81.77 230.01,81.77 230.01,44.79 208.51,44.79" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="180.13,53.82 180.13,53.82 180.13,45.22 199.05,45.22" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="180.99,53.82 180.99,53.82 180.99,46.08 199.05,46.08" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="181.85,53.82 181.85,53.82 181.85,46.94 199.05,46.94" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="203.78,43.93 203.78,38.94" fill="none" stroke="#8a5a44" stroke-width="1.8" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#a-eha)"/>
+<polyline points="203.78,43.93 203.78,39.20 179.27,39.20 179.27,39.20" fill="none" stroke="#8a5a44" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="179.27" cy="39.20" r="1.6" fill="#fff" stroke="#8a5a44" stroke-width="0.7"/><circle cx="179.27" cy="39.20" r="0.55" fill="#8a5a44"/>
 <rect x="199.05" y="43.93" width="9.46" height="4.30" fill="#fff" stroke="#1c2228" stroke-width="0.4"/>
 <circle cx="203.78" cy="46.08" r="1.90" fill="#fff" stroke="#1c2228" stroke-width="0.35"/><path d="M203.78,46.08 q1.41,0.97 1.90,0.00 z" fill="#1c2228"/><path d="M203.78,46.08 q-1.54,0.74 -0.95,1.65 z" fill="#1c2228"/><path d="M203.78,46.08 q0.13,-1.70 -0.95,-1.65 z" fill="#1c2228"/>
 <rect x="255.72" y="94.06" width="3.8" height="3.8" fill="#fff" stroke="#e07b16" stroke-width="0.55"/><path d="M255.72,94.06 l3.8,3.8 M259.52,94.06 l-3.8,3.8" stroke="#e07b16" stroke-width="0.45"/>
 <rect x="250.04" y="76.86" width="3.8" height="3.8" fill="#fff" stroke="#e07b16" stroke-width="0.55"/><path d="M250.04,76.86 l3.8,3.8 M253.84,76.86 l-3.8,3.8" stroke="#e07b16" stroke-width="0.45"/>
 <rect x="179.09" y="51.92" width="3.8" height="3.8" fill="#fff" stroke="#e07b16" stroke-width="0.55"/><path d="M179.09,51.92 l3.8,3.8 M182.89,51.92 l-3.8,3.8" stroke="#e07b16" stroke-width="0.45"/>
 <line x1="264.84" y1="144.98" x2="264.84" y2="139.48" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="264.84" cy="144.98" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="264.84" y="145.73" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
-<line x1="239.04" y1="144.98" x2="239.04" y2="139.48" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="239.04" cy="144.98" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="239.04" y="145.73" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
+<line x1="251.94" y1="144.98" x2="251.94" y2="139.48" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="251.94" cy="144.98" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="251.94" y="145.73" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
 <line x1="234.74" y1="37.91" x2="240.24" y2="37.91" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="234.74" cy="37.91" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="234.74" y="38.66" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
 <line x1="234.74" y1="33.61" x2="240.24" y2="33.61" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="234.74" cy="33.61" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="234.74" y="34.36" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
-<line x1="145.51" y1="86.50" x2="145.51" y2="81.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="145.51" cy="86.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="145.51" y="87.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
-<line x1="145.51" y1="43.50" x2="145.51" y2="49.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="145.51" cy="43.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="145.51" y="44.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
+<line x1="162.07" y1="43.50" x2="162.07" y2="49.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="162.07" cy="43.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="162.07" y="44.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
+<line x1="153.47" y1="43.50" x2="153.47" y2="49.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="153.47" cy="43.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="153.47" y="44.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
 <line x1="248.62" y1="104.43" x2="253.02" y2="104.43" stroke="#2e9e55" stroke-width="0.9"/>
 <line x1="237.27" y1="104.43" x2="241.67" y2="104.43" stroke="#2e9e55" stroke-width="0.9"/>
 <line x1="237.27" y1="73.94" x2="241.67" y2="73.94" stroke="#2e9e55" stroke-width="0.9"/>
@@ -215,42 +217,41 @@
 <polyline points="208.08,86.50 208.08,86.50" fill="none" stroke="#6c3fc4" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0.7"/>
 <circle cx="211.11" cy="46.08" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="211.11" y="46.83" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">1</text>
 <circle cx="208.08" cy="83.10" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="208.08" y="83.85" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">2</text>
-<text x="34.36" y="138.96" font-size="2.0" fill="#1f74d1" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">К·К: h 2,1 м, 50 см от углов</text>
-<text x="49.41" y="41.35" font-size="2.0" fill="#1f74d1" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">К·К над окном, h 2,65</text>
-<text x="133.26" y="81.77" font-size="2.0" fill="#1f74d1" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">К: h 2,1 м</text>
-<text x="133.26" y="49.52" font-size="2.0" fill="#1f74d1" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">К: h 2,1 м</text>
-<text x="31.28" y="95.16" font-size="2.0" fill="#e07b16" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">В1·120</text>
-<text x="36.96" y="79.56" font-size="2.0" fill="#e07b16" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">В2·90</text>
+<text x="34.36" y="138.96" font-size="2.0" fill="#1f74d1" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">К·К: сбоку и над окном</text>
+<text x="49.41" y="40.92" font-size="2.0" fill="#1f74d1" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">К·К над окном</text>
+<text x="124.23" y="52.96" font-size="2.0" fill="#1f74d1" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">К·К над окном</text>
+<text x="31.28" y="95.16" font-size="2.0" fill="#e07b16" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">В1·90</text>
+<text x="36.96" y="79.56" font-size="2.0" fill="#e07b16" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">В2·60</text>
 <text x="98.41" y="54.62" font-size="2.0" fill="#e07b16" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">В3·120</text>
-<text x="59.73" y="61.56" font-size="2.0" fill="#e07b16" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">5 труб Ø90</text>
-<text x="95.42" y="44.31" font-size="2.0" fill="#e07b16" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">3 трубы</text>
+<text x="59.73" y="61.56" font-size="2.0" fill="#e07b16" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">4 трубы Ø90</text>
+<text x="95.42" y="46.20" font-size="2.0" fill="#e07b16" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">3 трубы</text>
 <text x="82.52" y="51.23" font-size="2.0" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">вентилятор 1</text>
-<text x="84.52" y="37.51" font-size="2.0" fill="#8a5a44" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">выброс во двор</text>
+<text x="105.73" y="36.62" font-size="2.0" fill="#8a5a44" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">выброс выше кровли</text>
 <text x="78.22" y="80.30" font-size="2.0" fill="#6c3fc4" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">регулятор</text>
-<text x="12.00" y="155.50" font-size="4.2" fill="#1c2228" text-anchor="start" font-weight="700">1-й ЭТАЖ — зал, кухня и комната</text><text x="118.00" y="155.50" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">подписи слева — правая половина такая же</text>
+<text x="12.00" y="155.50" font-size="4.2" fill="#1c2228" text-anchor="start" font-weight="700">1-й ЭТАЖ</text><text x="48.00" y="155.50" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">подписи слева — правая половина такая же</text>
 <rect x="55.00" y="227.94" width="176.30" height="55.04" fill="#eef4e8" stroke="none" stroke-width="0"/>
 <rect x="55.00" y="163.44" width="176.30" height="14.62" fill="#eef4e8" stroke="none" stroke-width="0"/>
 <text x="143.15" y="253.74" font-size="3.2" fill="#9db48f" text-anchor="middle" font-weight="700">ДВОР</text>
 <text x="143.15" y="169.03" font-size="2.6" fill="#9db48f" text-anchor="middle" font-weight="700">ЗАДНИЙ ДВОР</text>
-<rect x="17.16" y="225.53" width="34.40" height="57.45" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="234.74" y="225.53" width="34.40" height="57.45" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="17.16" y="169.46" width="34.40" height="55.04" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="234.74" y="169.46" width="34.40" height="55.04" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="53.54" y="227.94" width="22.27" height="18.66" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="210.49" y="227.94" width="22.27" height="18.66" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="55.00" y="214.61" width="51.99" height="9.89" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="90.69" y="209.02" width="16.30" height="5.59" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="174.97" y="214.61" width="56.33" height="9.89" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="174.97" y="209.02" width="20.64" height="5.59" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="55.00" y="181.50" width="33.50" height="33.11" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="197.72" y="181.50" width="33.58" height="33.11" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="90.69" y="181.50" width="16.30" height="15.52" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="90.69" y="198.01" width="16.30" height="8.86" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="174.97" y="181.50" width="20.64" height="15.52" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="174.97" y="198.01" width="20.64" height="8.86" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="109.18" y="181.50" width="30.75" height="43.00" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="142.07" y="181.50" width="30.75" height="43.00" fill="#fbfaf6" stroke="none" stroke-width="0"/>
-<rect x="55.00" y="181.50" width="33.50" height="33.11" fill="#f1f0ec" stroke="#cfccc5" stroke-width="0.2"/>
+<rect x="17.16" y="225.53" width="34.40" height="57.45" fill="#e2eefc" stroke="none" stroke-width="0"/>
+<rect x="234.74" y="225.53" width="34.40" height="57.45" fill="#e2eefc" stroke="none" stroke-width="0"/>
+<rect x="17.16" y="169.46" width="34.40" height="55.04" fill="#fde8d2" stroke="none" stroke-width="0"/>
+<rect x="234.74" y="169.46" width="34.40" height="55.04" fill="#fde8d2" stroke="none" stroke-width="0"/>
+<rect x="53.54" y="227.94" width="22.27" height="18.66" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="210.49" y="227.94" width="22.27" height="18.66" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="55.00" y="214.61" width="51.99" height="9.89" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="90.69" y="209.02" width="16.30" height="5.59" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="174.97" y="214.61" width="56.33" height="9.89" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="174.97" y="209.02" width="20.64" height="5.59" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="55.00" y="181.50" width="33.50" height="33.11" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="197.72" y="181.50" width="33.58" height="33.11" fill="#f2f1ec" stroke="none" stroke-width="0"/>
+<rect x="90.69" y="181.50" width="16.30" height="15.52" fill="#fde8d2" stroke="none" stroke-width="0"/>
+<rect x="90.69" y="198.01" width="16.30" height="8.86" fill="#fde8d2" stroke="none" stroke-width="0"/>
+<rect x="174.97" y="181.50" width="20.64" height="15.52" fill="#fde8d2" stroke="none" stroke-width="0"/>
+<rect x="174.97" y="198.01" width="20.64" height="8.86" fill="#fde8d2" stroke="none" stroke-width="0"/>
+<rect x="109.18" y="181.50" width="30.75" height="43.00" fill="#e2eefc" stroke="none" stroke-width="0"/>
+<rect x="142.07" y="181.50" width="30.75" height="43.00" fill="#e2eefc" stroke="none" stroke-width="0"/>
+<rect x="55.00" y="181.50" width="33.50" height="33.11" fill="#f2f1ec" stroke="#cfccc5" stroke-width="0.2"/>
 <line x1="55.43" y1="211.34" x2="60.59" y2="211.34" stroke="#d6d3cc" stroke-width="0.2"/>
 <line x1="82.91" y1="211.34" x2="88.07" y2="211.34" stroke="#d6d3cc" stroke-width="0.2"/>
 <line x1="55.43" y1="208.07" x2="60.59" y2="208.07" stroke="#d6d3cc" stroke-width="0.2"/>
@@ -269,7 +270,7 @@
 <line x1="82.91" y1="188.47" x2="88.07" y2="188.47" stroke="#d6d3cc" stroke-width="0.2"/>
 <line x1="55.43" y1="185.20" x2="60.59" y2="185.20" stroke="#d6d3cc" stroke-width="0.2"/>
 <line x1="82.91" y1="185.20" x2="88.07" y2="185.20" stroke="#d6d3cc" stroke-width="0.2"/>
-<rect x="197.72" y="181.50" width="33.58" height="33.11" fill="#f1f0ec" stroke="#cfccc5" stroke-width="0.2"/>
+<rect x="197.72" y="181.50" width="33.58" height="33.11" fill="#f2f1ec" stroke="#cfccc5" stroke-width="0.2"/>
 <line x1="198.15" y1="211.34" x2="203.31" y2="211.34" stroke="#d6d3cc" stroke-width="0.2"/>
 <line x1="225.71" y1="211.34" x2="230.87" y2="211.34" stroke="#d6d3cc" stroke-width="0.2"/>
 <line x1="198.15" y1="208.07" x2="203.31" y2="208.07" stroke="#d6d3cc" stroke-width="0.2"/>
@@ -359,116 +360,127 @@
 <text x="219.26" y="219.34" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Холл</text>
 <text x="124.57" y="201.28" font-size="3.1" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Комната</text>
 <text x="157.43" y="201.28" font-size="3.1" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Комната</text>
-<polyline points="34.36,263.20 45.54,242.56 53.28,236.54 63.60,230.52 68.76,219.34 95.42,213.32 99.72,204.72" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
-<polyline points="43.82,178.92 46.40,203.00 57.58,218.48" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
-<polyline points="127.24,193.54 118.64,218.48 105.74,218.48 100.58,211.60" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
-<polyline points="96.71,193.54 96.71,193.54 96.71,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="95.85,193.54 95.85,193.54 95.85,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="94.99,193.54 94.99,193.54 94.99,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="94.13,193.54 94.13,193.54 94.13,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="102.30,202.48 102.30,202.48 102.30,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="101.44,202.48 101.44,202.48 101.44,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="100.58,202.48 100.58,202.48 100.58,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="103.59,182.79 103.59,176.94" fill="none" stroke="#8a5a44" stroke-width="1.8" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#a-eha)"/>
+<polyline points="34.36,280.40 36.08,254.60 53.28,236.54 64.46,233.96 68.76,218.48" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="49.84,273.52 41.24,253.74" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="68.76,218.48 56.72,204.72 44.68,182.36" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="68.76,218.48 89.40,213.32 99.72,205.58" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="124.23,221.92 129.82,200.42 120.36,202.14 110.04,218.48 100.58,213.32 96.28,204.72" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="95.94,193.54 95.94,193.54 95.94,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="94.90,193.54 94.90,193.54 94.90,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="101.96,202.48 101.96,202.48 101.96,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="100.92,202.48 100.92,202.48 100.92,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="21.46,183.22 21.46,183.22 21.46,179.78 48.98,179.78" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="104.45,182.79 104.45,177.20 104.45,177.20" fill="none" stroke="#8a5a44" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="104.45" cy="177.20" r="1.6" fill="#fff" stroke="#8a5a44" stroke-width="0.7"/><circle cx="104.45" cy="177.20" r="0.55" fill="#8a5a44"/>
+<polyline points="51.56,179.78 56.29,179.78 56.29,177.20 101.01,177.20 101.01,177.20" fill="none" stroke="#8a5a44" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="101.01" cy="177.20" r="1.6" fill="#fff" stroke="#8a5a44" stroke-width="0.7"/><circle cx="101.01" cy="177.20" r="0.55" fill="#8a5a44"/>
 <rect x="93.27" y="182.79" width="12.04" height="4.73" fill="#fff" stroke="#1c2228" stroke-width="0.4"/>
 <circle cx="99.29" cy="185.16" r="1.90" fill="#fff" stroke="#1c2228" stroke-width="0.35"/><path d="M99.29,185.16 q1.41,0.97 1.90,0.00 z" fill="#1c2228"/><path d="M99.29,185.16 q-1.54,0.74 -0.95,1.65 z" fill="#1c2228"/><path d="M99.29,185.16 q0.13,-1.70 -0.95,-1.65 z" fill="#1c2228"/>
+<rect x="48.98" y="178.49" width="2.58" height="2.58" fill="#fff" stroke="#1c2228" stroke-width="0.4"/>
+<circle cx="50.27" cy="179.78" r="1.90" fill="#fff" stroke="#1c2228" stroke-width="0.35"/><path d="M50.27,179.78 q1.41,0.97 1.90,0.00 z" fill="#1c2228"/><path d="M50.27,179.78 q-1.54,0.74 -0.95,1.65 z" fill="#1c2228"/><path d="M50.27,179.78 q0.13,-1.70 -0.95,-1.65 z" fill="#1c2228"/>
 <rect x="93.52" y="191.64" width="3.8" height="3.8" fill="#fff" stroke="#e07b16" stroke-width="0.55"/><path d="M93.52,191.64 l3.8,3.8 M97.32,191.64 l-3.8,3.8" stroke="#e07b16" stroke-width="0.45"/>
 <rect x="99.54" y="200.58" width="3.8" height="3.8" fill="#fff" stroke="#e07b16" stroke-width="0.55"/><path d="M99.54,200.58 l3.8,3.8 M103.34,200.58 l-3.8,3.8" stroke="#e07b16" stroke-width="0.45"/>
-<line x1="21.46" y1="282.98" x2="21.46" y2="277.48" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="21.46" cy="282.98" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="21.46" y="283.73" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
+<rect x="19.56" y="181.32" width="3.8" height="3.8" fill="#fff" stroke="#e07b16" stroke-width="0.55"/><path d="M19.56,181.32 l3.8,3.8 M23.36,181.32 l-3.8,3.8" stroke="#e07b16" stroke-width="0.45"/>
+<line x1="34.36" y1="282.98" x2="34.36" y2="277.48" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="34.36" cy="282.98" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="34.36" y="283.73" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
 <line x1="47.26" y1="282.98" x2="47.26" y2="277.48" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="47.26" cy="282.98" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="47.26" y="283.73" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
-<line x1="51.56" y1="173.76" x2="46.06" y2="173.76" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="51.56" cy="173.76" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="51.56" y="174.51" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
-<line x1="136.49" y1="224.50" x2="136.49" y2="219.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="136.49" cy="224.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="136.49" y="225.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
-<line x1="136.49" y1="181.50" x2="136.49" y2="187.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="136.49" cy="181.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="136.49" y="182.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
-<line x1="97.52" y1="207.94" x2="101.92" y2="207.94" stroke="#2e9e55" stroke-width="0.9"/>
-<line x1="108.06" y1="216.28" x2="108.06" y2="220.68" stroke="#2e9e55" stroke-width="0.9"/>
+<line x1="51.56" y1="274.38" x2="46.06" y2="274.38" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="51.56" cy="274.38" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="51.56" y="275.13" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
+<line x1="119.93" y1="224.50" x2="119.93" y2="219.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="119.93" cy="224.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="119.93" y="225.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
+<line x1="128.53" y1="224.50" x2="128.53" y2="219.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="128.53" cy="224.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="128.53" y="225.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
 <line x1="53.28" y1="234.34" x2="53.28" y2="238.74" stroke="#2e9e55" stroke-width="0.9"/>
+<line x1="108.06" y1="216.28" x2="108.06" y2="220.68" stroke="#2e9e55" stroke-width="0.9"/>
+<line x1="97.52" y1="207.94" x2="101.92" y2="207.94" stroke="#2e9e55" stroke-width="0.9"/>
 <polyline points="92.84,209.02 92.84,209.02 92.84,185.37 93.27,185.37 93.27,185.37" fill="none" stroke="#6c3fc4" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0.7"/>
 <polyline points="92.84,209.02 92.84,209.02" fill="none" stroke="#6c3fc4" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0.7"/>
+<polyline points="51.56,180.64 51.56,180.64" fill="none" stroke="#6c3fc4" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0.7"/>
+<polyline points="51.56,180.64 51.56,180.64" fill="none" stroke="#6c3fc4" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0.7"/>
 <circle cx="90.67" cy="185.16" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="90.67" y="185.91" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">3</text>
 <circle cx="92.84" cy="212.42" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="92.84" y="213.17" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">4</text>
-<polyline points="251.94,263.20 240.76,242.56 233.02,236.54 222.70,230.52 217.54,219.34 186.58,213.32 182.28,204.72" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
-<polyline points="242.48,178.92 239.90,203.00 228.72,218.48" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
-<polyline points="154.76,193.54 163.36,218.48 176.26,218.48 181.42,211.60" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
-<polyline points="185.29,193.54 185.29,193.54 185.29,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="186.15,193.54 186.15,193.54 186.15,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="187.01,193.54 187.01,193.54 187.01,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="187.87,193.54 187.87,193.54 187.87,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="179.70,202.48 179.70,202.48 179.70,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="180.56,202.48 180.56,202.48 180.56,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="181.42,202.48 181.42,202.48 181.42,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="178.41,182.79 178.41,176.94" fill="none" stroke="#8a5a44" stroke-width="1.8" stroke-linecap="butt" stroke-linejoin="round" marker-end="url(#a-eha)"/>
+<circle cx="46.38" cy="179.78" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="46.38" y="180.53" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">5</text>
+<circle cx="51.56" cy="180.64" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="51.56" y="181.39" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">6</text>
+<polyline points="251.94,280.40 250.22,254.60 233.02,236.54 221.84,233.96 217.54,218.48" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="236.46,273.52 245.06,253.74" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="217.54,218.48 229.58,204.72 241.62,182.36" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="217.54,218.48 196.90,213.32 182.28,205.58" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="157.77,221.92 152.18,200.42 161.64,202.14 171.96,218.48 181.42,213.32 185.72,204.72" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
+<polyline points="186.06,193.54 186.06,193.54 186.06,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="187.10,193.54 187.10,193.54 187.10,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="180.04,202.48 180.04,202.48 180.04,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="181.08,202.48 181.08,202.48 181.08,187.52" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="264.84,183.22 264.84,183.22 264.84,179.78 237.32,179.78" fill="none" stroke="#e07b16" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="177.55,182.79 177.55,177.20 177.55,177.20" fill="none" stroke="#8a5a44" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="177.55" cy="177.20" r="1.6" fill="#fff" stroke="#8a5a44" stroke-width="0.7"/><circle cx="177.55" cy="177.20" r="0.55" fill="#8a5a44"/>
+<polyline points="234.74,179.78 230.01,179.78 230.01,177.20 180.99,177.20 180.99,177.20" fill="none" stroke="#8a5a44" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="180.99" cy="177.20" r="1.6" fill="#fff" stroke="#8a5a44" stroke-width="0.7"/><circle cx="180.99" cy="177.20" r="0.55" fill="#8a5a44"/>
 <rect x="176.69" y="182.79" width="12.04" height="4.73" fill="#fff" stroke="#1c2228" stroke-width="0.4"/>
 <circle cx="182.71" cy="185.16" r="1.90" fill="#fff" stroke="#1c2228" stroke-width="0.35"/><path d="M182.71,185.16 q1.41,0.97 1.90,0.00 z" fill="#1c2228"/><path d="M182.71,185.16 q-1.54,0.74 -0.95,1.65 z" fill="#1c2228"/><path d="M182.71,185.16 q0.13,-1.70 -0.95,-1.65 z" fill="#1c2228"/>
+<rect x="234.74" y="178.49" width="2.58" height="2.58" fill="#fff" stroke="#1c2228" stroke-width="0.4"/>
+<circle cx="236.03" cy="179.78" r="1.90" fill="#fff" stroke="#1c2228" stroke-width="0.35"/><path d="M236.03,179.78 q1.41,0.97 1.90,0.00 z" fill="#1c2228"/><path d="M236.03,179.78 q-1.54,0.74 -0.95,1.65 z" fill="#1c2228"/><path d="M236.03,179.78 q0.13,-1.70 -0.95,-1.65 z" fill="#1c2228"/>
 <rect x="184.68" y="191.64" width="3.8" height="3.8" fill="#fff" stroke="#e07b16" stroke-width="0.55"/><path d="M184.68,191.64 l3.8,3.8 M188.48,191.64 l-3.8,3.8" stroke="#e07b16" stroke-width="0.45"/>
 <rect x="178.66" y="200.58" width="3.8" height="3.8" fill="#fff" stroke="#e07b16" stroke-width="0.55"/><path d="M178.66,200.58 l3.8,3.8 M182.46,200.58 l-3.8,3.8" stroke="#e07b16" stroke-width="0.45"/>
-<line x1="264.84" y1="282.98" x2="264.84" y2="277.48" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="264.84" cy="282.98" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="264.84" y="283.73" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
+<rect x="262.94" y="181.32" width="3.8" height="3.8" fill="#fff" stroke="#e07b16" stroke-width="0.55"/><path d="M262.94,181.32 l3.8,3.8 M266.74,181.32 l-3.8,3.8" stroke="#e07b16" stroke-width="0.45"/>
+<line x1="251.94" y1="282.98" x2="251.94" y2="277.48" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="251.94" cy="282.98" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="251.94" y="283.73" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
 <line x1="239.04" y1="282.98" x2="239.04" y2="277.48" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="239.04" cy="282.98" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="239.04" y="283.73" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
-<line x1="234.74" y1="173.76" x2="240.24" y2="173.76" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="234.74" cy="173.76" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="234.74" y="174.51" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
-<line x1="145.51" y1="224.50" x2="145.51" y2="219.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="145.51" cy="224.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="145.51" y="225.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
-<line x1="145.51" y1="181.50" x2="145.51" y2="187.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="145.51" cy="181.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="145.51" y="182.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
-<line x1="180.08" y1="207.94" x2="184.48" y2="207.94" stroke="#2e9e55" stroke-width="0.9"/>
-<line x1="173.94" y1="216.28" x2="173.94" y2="220.68" stroke="#2e9e55" stroke-width="0.9"/>
+<line x1="234.74" y1="274.38" x2="240.24" y2="274.38" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="234.74" cy="274.38" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="234.74" y="275.13" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
+<line x1="162.07" y1="224.50" x2="162.07" y2="219.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="162.07" cy="224.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="162.07" y="225.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
+<line x1="153.47" y1="224.50" x2="153.47" y2="219.00" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="153.47" cy="224.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="153.47" y="225.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text>
 <line x1="233.02" y1="234.34" x2="233.02" y2="238.74" stroke="#2e9e55" stroke-width="0.9"/>
+<line x1="173.94" y1="216.28" x2="173.94" y2="220.68" stroke="#2e9e55" stroke-width="0.9"/>
+<line x1="180.08" y1="207.94" x2="184.48" y2="207.94" stroke="#2e9e55" stroke-width="0.9"/>
 <polyline points="189.16,209.02 189.16,209.02 189.16,185.37 188.73,185.37 188.73,185.37" fill="none" stroke="#6c3fc4" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0.7"/>
 <polyline points="189.16,209.02 189.16,209.02" fill="none" stroke="#6c3fc4" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0.7"/>
+<polyline points="234.74,180.64 234.74,180.64" fill="none" stroke="#6c3fc4" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0.7"/>
+<polyline points="234.74,180.64 234.74,180.64" fill="none" stroke="#6c3fc4" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 0.7"/>
 <circle cx="191.33" cy="185.16" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="191.33" y="185.91" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">3</text>
 <circle cx="189.16" cy="212.42" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="189.16" y="213.17" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">4</text>
-<text x="34.36" y="276.96" font-size="2.0" fill="#1f74d1" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">К·К: h 2,1 м, 50 см от углов</text>
-<text x="49.41" y="178.49" font-size="2.0" fill="#1f74d1" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">К над окном, h 2,65</text>
-<text x="133.26" y="219.77" font-size="2.0" fill="#1f74d1" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">К: h 2,1 м</text>
-<text x="133.26" y="187.52" font-size="2.0" fill="#1f74d1" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">К: h 2,1 м</text>
-<text x="92.82" y="194.34" font-size="2.0" fill="#e07b16" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">В4 ванная·160</text>
-<text x="104.04" y="203.28" font-size="2.0" fill="#e07b16" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">В5 с/у·120</text>
+<circle cx="239.92" cy="179.78" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="239.92" y="180.53" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">5</text>
+<circle cx="234.74" cy="180.64" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="234.74" y="181.39" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">6</text>
+<text x="34.36" y="276.96" font-size="2.0" fill="#1f74d1" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">К·К: над окном и справа</text>
+<text x="48.98" y="268.36" font-size="2.0" fill="#1f74d1" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">К сбоку</text>
+<text x="124.23" y="218.91" font-size="2.0" fill="#1f74d1" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">К·К над окном</text>
+<text x="92.82" y="194.34" font-size="2.0" fill="#e07b16" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">В4 ванная·80</text>
+<text x="104.04" y="203.28" font-size="2.0" fill="#e07b16" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">В5 с/у·60</text>
+<text x="19.96" y="188.42" font-size="2.0" fill="#e07b16" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">В6 над плитой·100</text>
+<text x="48.48" y="177.18" font-size="2.0" fill="#1c2228" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">вентилятор 3</text>
 <text x="88.07" y="185.96" font-size="2.0" fill="#1c2228" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">вентилятор 2</text>
-<text x="105.59" y="175.51" font-size="2.0" fill="#8a5a44" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">выброс во двор</text>
-<text x="92.84" y="215.52" font-size="2.0" fill="#6c3fc4" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">регулятор</text>
-<text x="288.00" y="20.00" font-size="6.4" fill="#1c2228" text-anchor="start" font-weight="700">Вентиляция «СамВент»</text>
-<text x="288.00" y="25.80" font-size="3.4" fill="#5b646b" text-anchor="start" font-weight="600">весь дом · 1-й и 2-й этаж</text>
-<text x="288.00" y="34.30" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">КАК РАБОТАЕТ</text>
-<text x="288.00" y="38.90" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">1. Воздух с улицы входит в комнаты через клапаны К.</text>
-<text x="288.00" y="43.00" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">2. Проходит под дверью (щель 2 см) в коридор.</text>
-<text x="288.00" y="47.10" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">3. Вентилятор тянет его из санузлов и кладовой</text>
-<text x="288.00" y="51.20" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">    (решётки В) по трубам и выбрасывает во двор.</text>
-<text x="288.00" y="58.80" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ОБОЗНАЧЕНИЯ</text>
-<line x1="290.00" y1="62.40" x2="290.00" y2="62.40" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="290.00" cy="62.40" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="290.00" y="63.15" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text><text x="294.50" y="63.40" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">клапан в стене (без электричества)</text>
-<rect x="288.10" y="65.40" width="3.8" height="3.8" fill="#fff" stroke="#e07b16" stroke-width="0.55"/><path d="M288.10,65.40 l3.8,3.8 M291.90,65.40 l-3.8,3.8" stroke="#e07b16" stroke-width="0.45"/><text x="294.50" y="68.30" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">вытяжная решётка в потолке, h 2,45 м</text>
-<line x1="288" y1="72.20000000000002" x2="292.5" y2="72.20000000000002" stroke="#e07b16" stroke-width="0.8"/><text x="294.50" y="73.20" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">гибкая труба Ø90 (1 линия = 1 труба)</text>
-<circle cx="290.00" cy="77.10" r="1.90" fill="#fff" stroke="#1c2228" stroke-width="0.35"/><path d="M290.00,77.10 q1.41,0.97 1.90,0.00 z" fill="#1c2228"/><path d="M290.00,77.10 q-1.54,0.74 -0.95,1.65 z" fill="#1c2228"/><path d="M290.00,77.10 q0.13,-1.70 -0.95,-1.65 z" fill="#1c2228"/><text x="294.50" y="78.10" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">вентилятор + коллектор (под потолком)</text>
-<line x1="288" y1="82.00000000000003" x2="292.5" y2="82.00000000000003" stroke="#8a5a44" stroke-width="1.8"/><text x="294.50" y="83.00" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">выброс Ø160 через стену во двор</text>
-<line x1="288.6" y1="86.90000000000003" x2="291.8" y2="86.90000000000003" stroke="#2e9e55" stroke-width="1"/><text x="294.50" y="87.90" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">щель 2 см под дверью</text>
-<circle cx="290.00" cy="91.80" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="290.00" y="92.55" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">1</text><text x="294.50" y="92.80" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">электрика (см. ниже)</text>
-<text x="288.00" y="100.20" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">СКОЛЬКО ВОЗДУХА (одна половина дома)</text>
-<text x="288.00" y="104.80" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="700">2 эт.</text><text x="297.00" y="104.80" font-size="2.8" fill="#1c2228" text-anchor="start" font-weight="600">Родители</text><text x="327.50" y="104.80" font-size="2.8" fill="#1f74d1" text-anchor="start" font-weight="400">2 К</text><text x="341.00" y="104.80" font-size="2.8" fill="#1c2228" text-anchor="end" font-weight="700">120</text><text x="343.00" y="104.80" font-size="2.7" fill="#e07b16" text-anchor="start" font-weight="400">В1 с/у · 3 трубы</text>
-<text x="288.00" y="109.00" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="700"></text><text x="297.00" y="109.00" font-size="2.8" fill="#1c2228" text-anchor="start" font-weight="600">Детская (крыло)</text><text x="327.50" y="109.00" font-size="2.8" fill="#1f74d1" text-anchor="start" font-weight="400">2 К</text><text x="341.00" y="109.00" font-size="2.8" fill="#1c2228" text-anchor="end" font-weight="700">90</text><text x="343.00" y="109.00" font-size="2.7" fill="#e07b16" text-anchor="start" font-weight="400">В2 кладовая · 2 трубы</text>
-<text x="288.00" y="113.20" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="700"></text><text x="297.00" y="113.20" font-size="2.8" fill="#1c2228" text-anchor="start" font-weight="600">Детская (центр)</text><text x="327.50" y="113.20" font-size="2.8" fill="#1f74d1" text-anchor="start" font-weight="400">2 К</text><text x="341.00" y="113.20" font-size="2.8" fill="#1c2228" text-anchor="end" font-weight="700">120</text><text x="343.00" y="113.20" font-size="2.7" fill="#e07b16" text-anchor="start" font-weight="400">В3 общий с/у · 3 трубы</text>
-<line x1="288" y1="114.40000000000005" x2="406" y2="114.40000000000005" stroke="#dde" stroke-width="0.25"/>
-<text x="288.00" y="117.40" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="700">1 эт.</text><text x="297.00" y="117.40" font-size="2.8" fill="#1c2228" text-anchor="start" font-weight="600">Зал 2 К + кухня 1 К</text><text x="327.50" y="117.40" font-size="2.8" fill="#1f74d1" text-anchor="start" font-weight="400">3 К</text><text x="341.00" y="117.40" font-size="2.8" fill="#1c2228" text-anchor="end" font-weight="700">160</text><text x="343.00" y="117.40" font-size="2.7" fill="#e07b16" text-anchor="start" font-weight="400">В4 ванная · 4 трубы</text>
-<text x="288.00" y="121.60" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="700"></text><text x="297.00" y="121.60" font-size="2.8" fill="#1c2228" text-anchor="start" font-weight="600">Комната (центр)</text><text x="327.50" y="121.60" font-size="2.8" fill="#1f74d1" text-anchor="start" font-weight="400">2 К</text><text x="341.00" y="121.60" font-size="2.8" fill="#1c2228" text-anchor="end" font-weight="700">120</text><text x="343.00" y="121.60" font-size="2.7" fill="#e07b16" text-anchor="start" font-weight="400">В5 с/у · 3 трубы</text>
-<line x1="288" y1="123.00000000000006" x2="406" y2="123.00000000000006" stroke="#bbc" stroke-width="0.3"/>
-<text x="288.00" y="126.30" font-size="2.8" fill="#1c2228" text-anchor="start" font-weight="700">Вентилятор 1 (2 эт.): 330 м³/ч → брать 350–400</text>
-<text x="288.00" y="130.50" font-size="2.8" fill="#1c2228" text-anchor="start" font-weight="700">Вентилятор 2 (1 эт.): 280 м³/ч → брать 300–350</text>
-<text x="288.00" y="138.00" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ПОЧЕМУ ПО 3 ТРУБЫ</text>
-<text x="288.00" y="142.60" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">Одна гибкая труба Ø90 тихо пропускает ~40–45 м³/ч.</text>
-<text x="288.00" y="146.70" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">Если гнать больше — шумит. Поэтому: 120 м³/ч = 3 трубы,</text>
-<text x="288.00" y="150.80" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">90 = 2 трубы, 160 = 4 трубы. Каждую трубу на коллекторе</text>
-<text x="288.00" y="154.90" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">можно подкрутить дросселем отдельно.</text>
-<text x="288.00" y="162.50" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ЭЛЕКТРИКА (одна половина дома)</text>
-<text x="288.00" y="167.10" font-size="2.85" fill="#6c3fc4" text-anchor="start" font-weight="400">① вентилятор 1 — коробка у вентилятора, 2-й эт.</text>
-<text x="288.00" y="171.20" font-size="2.85" fill="#6c3fc4" text-anchor="start" font-weight="400">② регулятор 1 — холл 2-го эт., h 1,5 м</text>
-<text x="288.00" y="175.30" font-size="2.85" fill="#6c3fc4" text-anchor="start" font-weight="400">③ вентилятор 2 — коробка в потолке ванной, 1-й эт.</text>
-<text x="288.00" y="179.40" font-size="2.85" fill="#6c3fc4" text-anchor="start" font-weight="400">④ регулятор 2 — холл 1-го эт., у двери с/у, h 1,5 м</text>
-<text x="288.00" y="183.50" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">Кабель 3×1,5 от щита (автомат 10 А): щит → ② → ①,</text>
-<text x="288.00" y="187.60" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">и отдельно щит → ④ → ③.</text>
-<text x="288.00" y="195.20" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">КУПИТЬ (на весь дом)</text>
-<text x="288.00" y="199.80" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">• 22 стеновых клапана Ø125 с фильтром</text>
-<text x="288.00" y="203.90" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">• 4 тихих канальных вентилятора: 2 × 350–400 и 2 × 300–350</text>
-<text x="288.00" y="208.00" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">• 4 коллектора на 8 труб с дросселями + 4 глушителя</text>
-<text x="288.00" y="212.10" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">• ~177 м гибкой трубы Ø90 · 10 потолочных решёток</text>
-<text x="288.00" y="216.20" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">• 4 фасадные решётки Ø160 с обратным клапаном</text>
-<text x="288.00" y="223.80" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ВАЖНО</text>
-<text x="288.00" y="228.40" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">• Окна плотные, иначе воздух пойдёт через окна.</text>
-<text x="288.00" y="232.50" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">• Потолок комнат не трогаем; короб ~50×10 см под трубы —</text>
-<text x="288.00" y="236.60" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">  только в холле, коридоре и над лестницей.</text>
-<text x="288.00" y="240.70" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">• Кухонная вытяжка — отдельно, в эту систему не входит.</text>
-<text x="288.00" y="244.80" font-size="2.85" fill="#1c2228" text-anchor="start" font-weight="400">• Кровлю не сверлим: выброс через заднюю стену.</text>
+<text x="107.45" y="173.76" font-size="2.0" fill="#8a5a44" text-anchor="start" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">выброс выше кровли</text>
+<text x="92.84" y="215.52" font-size="2.0" fill="#6c3fc4" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">регулятор 2</text>
+<text x="48.56" y="186.14" font-size="2.0" fill="#6c3fc4" text-anchor="end" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">регулятор 3</text>
+<text x="288.00" y="18.00" font-size="6.4" fill="#1c2228" text-anchor="start" font-weight="700">Вентиляция «СамВент»</text>
+<text x="288.00" y="24.00" font-size="3.2" fill="#5b646b" text-anchor="start" font-weight="600">лист 1 из 2 · план, весь дом</text>
+<text x="288.00" y="33.00" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">КУДА ИДЁТ ВОЗДУХ</text>
+<rect x="288" y="34.7" width="7" height="7" fill="#e2eefc" stroke="#aab" stroke-width="0.25"/>
+<text x="298.00" y="37.50" font-size="2.9" fill="#1c2228" text-anchor="start" font-weight="700">1. Чистые комнаты</text><text x="298.00" y="41.30" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">воздух с улицы входит через клапаны К</text>
+<rect x="288" y="43.900000000000006" width="7" height="7" fill="#f2f1ec" stroke="#aab" stroke-width="0.25"/>
+<text x="298.00" y="46.70" font-size="2.9" fill="#1c2228" text-anchor="start" font-weight="700">2. Коридор и холл</text><text x="298.00" y="50.50" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">сюда он выходит под дверью (щель 2 см)</text>
+<rect x="288" y="53.10000000000001" width="7" height="7" fill="#fde8d2" stroke="#aab" stroke-width="0.25"/>
+<text x="298.00" y="55.90" font-size="2.9" fill="#1c2228" text-anchor="start" font-weight="700">3. Санузлы, стирка, кухня</text><text x="298.00" y="59.70" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="400">отсюда вентилятор выбрасывает его наружу</text>
+<text x="288.00" y="65.10" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="600">Запахи и влага не попадают в спальни.</text>
+<text x="288.00" y="72.00" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ОБОЗНАЧЕНИЯ</text>
+<line x1="290.00" y1="75.50" x2="290.00" y2="75.50" stroke="#1f74d1" stroke-width="0.7" marker-end="url(#a-sup)"/><circle cx="290.00" cy="75.50" r="1.55" fill="#1f74d1" stroke="#fff" stroke-width="0.3"/><text x="290.00" y="76.25" font-size="2.0" fill="#fff" text-anchor="middle" font-weight="700">К</text><text x="294.50" y="76.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">клапан в стене, 45 м³/ч</text>
+<rect x="288.10" y="78.30" width="3.8" height="3.8" fill="#fff" stroke="#e07b16" stroke-width="0.55"/><path d="M288.10,78.30 l3.8,3.8 M291.90,78.30 l-3.8,3.8" stroke="#e07b16" stroke-width="0.45"/><text x="294.50" y="81.20" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">вытяжная решётка в потолке</text>
+<line x1="288" y1="84.90000000000002" x2="292.5" y2="84.90000000000002" stroke="#e07b16" stroke-width="0.8"/><text x="294.50" y="85.90" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">гибкая труба Ø90</text>
+<circle cx="290.00" cy="89.60" r="1.90" fill="#fff" stroke="#1c2228" stroke-width="0.35"/><path d="M290.00,89.60 q1.41,0.97 1.90,0.00 z" fill="#1c2228"/><path d="M290.00,89.60 q-1.54,0.74 -0.95,1.65 z" fill="#1c2228"/><path d="M290.00,89.60 q0.13,-1.70 -0.95,-1.65 z" fill="#1c2228"/><text x="294.50" y="90.60" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">вентилятор с коллектором / кухонный</text>
+<line x1="288" y1="94.30000000000003" x2="292.5" y2="94.30000000000003" stroke="#8a5a44" stroke-width="1.2"/><text x="294.50" y="95.30" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">выброс: по задней стене выше кровли</text>
+<line x1="288.6" y1="99.00000000000003" x2="291.8" y2="99.00000000000003" stroke="#2e9e55" stroke-width="1"/><text x="294.50" y="100.00" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">щель 2 см под дверью</text>
+<circle cx="290.00" cy="103.70" r="1.7" fill="#fff" stroke="#6c3fc4" stroke-width="0.55"/><text x="290.00" y="104.45" font-size="2.1" fill="#6c3fc4" text-anchor="middle" font-weight="700">1</text><text x="294.50" y="104.70" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">электрика (номера ниже)</text>
+<text x="288.00" y="112.40" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ПРИТОК = ВЫТЯЖКА (половина дома), м³/ч</text>
+<text x="288.00" y="116.90" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="700">2 эт.</text><text x="298.00" y="116.90" font-size="2.7" fill="#1f74d1" text-anchor="start" font-weight="400">3 спальни, 6 клапанов: 270</text><text x="360.00" y="116.90" font-size="2.7" fill="#e07b16" text-anchor="start" font-weight="400">В1+В2+В3: 270</text>
+<text x="288.00" y="121.00" font-size="2.6" fill="#5b646b" text-anchor="start" font-weight="700">1 эт.</text><text x="298.00" y="121.00" font-size="2.7" fill="#1f74d1" text-anchor="start" font-weight="400">зал + комната, 5 клапанов: 225</text><text x="360.00" y="121.00" font-size="2.7" fill="#e07b16" text-anchor="start" font-weight="400">В4+В5+В6: 240</text>
+<text x="288.00" y="128.10" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ВЕНТИЛЯТОРЫ (по 3 на половину)</text>
+<text x="288.00" y="132.60" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="600">№1 · 2 эт., лестница: 270 м³/ч при 120 Па</text>
+<text x="288.00" y="136.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="600">№2 · 1 эт., ванная: 140 м³/ч при 60 Па</text>
+<text x="288.00" y="140.40" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="600">№3 · 1 эт., кухня: 100 м³/ч при 70 Па</text>
+<text x="288.00" y="144.30" font-size="2.55" fill="#5b646b" text-anchor="start" font-weight="400">Выбирать по этой точке на графике, не по максимуму.</text>
+<text x="288.00" y="151.20" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">ЭЛЕКТРИКА</text>
+<text x="288.00" y="155.70" font-size="2.75" fill="#6c3fc4" text-anchor="start" font-weight="400">①② вентилятор 1 и регулятор (холл 2 эт.)</text>
+<text x="288.00" y="159.60" font-size="2.75" fill="#6c3fc4" text-anchor="start" font-weight="400">③④ вентилятор 2 и регулятор (холл 1 эт.)</text>
+<text x="288.00" y="163.50" font-size="2.75" fill="#6c3fc4" text-anchor="start" font-weight="400">⑤⑥ вентилятор 3 и регулятор (кухня)</text>
+<text x="288.00" y="167.40" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">Кабель 3×1,5: щит → регулятор → вентилятор.</text>
+<text x="288.00" y="174.30" font-size="2.7" fill="#5b646b" text-anchor="start" font-weight="700">КУПИТЬ (на весь дом)</text>
+<text x="288.00" y="178.80" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• 22 клапана Ø125: ≥45 м³/ч при 20 Па с фильтром</text>
+<text x="288.00" y="182.70" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• вентиляторы: 2 шт. каждого из трёх типов</text>
+<text x="288.00" y="186.60" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• кухонный: труба Ø125 от плиты (жироулавливающая сетка)</text>
+<text x="288.00" y="190.50" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• 4 коллектора с дросселями + 6 глушителей</text>
+<text x="288.00" y="194.40" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• ~139 м трубы Ø90 · 10 решёток в потолок</text>
+<text x="288.00" y="198.30" font-size="2.75" fill="#1c2228" text-anchor="start" font-weight="400">• утеплённые трубы Ø160 / Ø125, зонты, дренаж</text>
 </svg>

@@ -472,6 +472,12 @@ def plan_svg(floor):
             py -= e["nrm"][1] * 1.6
         o += vent_sym(px, py)
         lab = "вент. 150" if e["kind"] == "regulator" else "питание вентилятора"
+        if e.get("fan") == 3:                        # кухня: вентилятор и регулятор в одном простенке
+            o.append(txt(px - 2.5, py - 1.0, "вентилятор 265", 1.8, C["vent"], "end", 700, halo=True))
+            continue
+        if e["kind"] == "regulator" and abs(x - 4200) < 1:
+            o.append(txt(px - 2.5, py + 2.6, "регулятор 150", 1.8, C["vent"], "end", 700, halo=True))
+            continue
         if e["kind"] == "regulator":
             o.append(txt(px, py + (-2.4 if e["nrm"][1] > 0 else 4.0), lab, 1.8, C["vent"], "middle", 700, halo=True))
         else:

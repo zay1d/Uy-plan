@@ -174,11 +174,11 @@ label.file input{position:absolute;inset:0;opacity:0;cursor:pointer}
       <ul class="legend" aria-label="Обозначения">
         <li><i style="background:var(--sup)"></i>Клапан притока в стене</li>
         <li><i style="background:var(--eta)"></i>Вытяжка, трубы Ø90</li>
-        <li><i style="background:var(--eha)"></i>Выброс во двор</li>
+        <li><i style="background:var(--eha)"></i>Выброс выше кровли</li>
         <li><i style="background:var(--power)"></i>Кабель вентилятора</li>
       </ul>
       <div class="vtable-wrap"><table class="vtable" id="ventTable"></table></div>
-      <p class="note">Свежий воздух входит в спальни через клапаны в наружных стенах, проходит под дверями и вытягивается вентилятором из санузлов и кладовой во двор. Кровлю не сверлим. Нажмите на клапан, решётку, трубу или вентилятор — внизу появятся подробности.</p>
+      <p class="note">Свежий воздух входит в спальни и зал через клапаны у окон, проходит под дверями в коридор и вытягивается из санузлов, стирки и кухни. Выброс — трубой по задней стене выше кровли, кровлю не сверлим. Нажмите на клапан, решётку, трубу или вентилятор — внизу появятся подробности.</p>
     </section>
 
     <section aria-label="Объекты" id="objSection" hidden>
@@ -204,7 +204,7 @@ label.file input{position:absolute;inset:0;opacity:0;cursor:pointer}
     <section aria-label="Чертежи">
       <h2>Чертежи в PDF — для мастеров</h2>
       <a class="btn dl" id="dlVent" href="plan/samvent.pdf" target="_blank" rel="noopener">
-        <b>Вентиляция «СамВент» — для мастеров</b><span>1 лист A3: оба этажа, клапаны, трубы, вентиляторы, электрика, что купить</span></a>
+        <b>Вентиляция «СамВент» — для мастеров</b><span>2 листа A3: план с движением воздуха, клапаны, трубы, вентиляторы, разрезы и расчёт</span></a>
       <a class="btn dl" id="dlElec" href="plan/elektrika.pdf" target="_blank" rel="noopener">
         <b>Электрика — розетки, выключатели, свет</b><span>2 листа A3: 1-й и 2-й этаж, кухня и мебель, линии щита</span></a>
       <a class="btn dl" id="dlPlan" href="plan/plan-doma.pdf" target="_blank" rel="noopener">
@@ -504,7 +504,7 @@ const VENT_COLORS = {sup:0x2f7fd6, eta:0xde8a2c, oda:0x3f9e4d, eha:0x8a5a44};
 const VENT_NAMES = {sup:"Приток", eta:"Вытяжка", oda:"Забор наружного воздуха", eha:"Выброс"};
 const ZONE_NAMES = {roof:"на кровле, в теплоизоляции 50 мм и защитном кожухе",
   riser:"в утеплённом коробе на фасаде (задний двор)", flex:"гибкая антибактериальная труба Ø90 под потолком (короб ~10 см)",
-  outlet:"сквозь заднюю стену во двор, снаружи решётка с обратным клапаном", box:"сквозь стену Г, в коробе под потолком лестницы / холла / коридора", yard:"во дворе, колпак сеткой вниз на высоте 2 м",
+  stack:"сквозь стену и вверх по ней в утеплённом коробе, на ~1 м выше кровли; сверху зонт, снизу дренаж", box:"сквозь стену Г, в коробе под потолком лестницы / холла / коридора", yard:"во дворе, колпак сеткой вниз на высоте 2 м",
   ceil2:"в подшивном потолке санузла / кладовой 2-го этажа", ceil1:"в подшивном потолке санузла 1-го этажа"};
 const ventMats = {};
 function ventMat(type, reserve){
@@ -683,10 +683,11 @@ function showVent(info){
   if (info.kind === "unit" && HOUSE.vent.system === "samvent"){
     const u = info.unit || side.unit;
     title = `${u.name} + коллектор`;
-    lines.push(`тянет ${u.flow} м³/ч из санузлов${u.floor === 2 ? " и кладовой" : ""} ${u.floor}-го этажа`,
-      `канальный, тихий, ${u.floor === 2 ? "350–400" : "300–350"} м³/ч, с глушителем`,
-      u.where, "коллектор с дросселями — настройка по каждой трубе",
-      "выброс Ø160 сквозь заднюю стену во двор");
+    const a = HOUSE.vent.aero.find(a => a.fan === u.n);
+    if (u.n === 3) title = u.name + " (кухня)";
+    lines.push(`расход ${a.flow} м³/ч при давлении ${a.pa} Па — выбирать по этой точке`, u.where,
+      u.n === 3 ? "канальный, тихий, с глушителем и обратным клапаном" : "с глушителем и коллектором: дроссель на каждой ветке",
+      "выброс трубой по задней стене выше кровли");
   } else if (info.kind === "unit"){
     title = `${side.unit.name} (${HOUSE.vent.unitCapacity} м³/ч)`;
     lines.push(`расчёт: ${side.total} м³/ч приток = ${side.total} м³/ч вытяжка`,
@@ -708,17 +709,22 @@ function showVent(info){
     title = VENT_NAMES[d.type] + (to ? ` → ${to}` : "");
     lines.push(`Ø${d.d} мм · ${d.flow} м³/ч · ${fmt(d.v)} м/с`, ZONE_NAMES[d.zone] || "");
     if (d.type === "oda") lines.push("во дворе, колпак сеткой вниз на высоте 2 м от земли");
-    if (d.type === "eha") lines.push("в коробе по фасаду вверх и снаружи по стене, дефлектор на 1 м выше кровли (кровлю не сверлим)");
+    if (d.type === "eha" && d.zone !== "stack") lines.push("в коробе по фасаду вверх и снаружи по стене, дефлектор на 1 м выше кровли (кровлю не сверлим)");
     if (d.reserve) lines.push("резерв: прокладывать, если комната станет спальней");
   } else if (info.kind === "grille" && g_kind(info) === "valve"){
     const g = info.grille;
     title = `Приточный клапан · ${roomName(side, g.room)}`;
-    lines.push(`~${g.flow} м³/ч, без электричества, фильтр от пыли и насекомых`, g.wall,
+    lines.push(`не меньше ${g.flow} м³/ч при 20 Па, без электричества, с фильтром`, g.wall,
       `центр на ${fmt((g.pos[2] - HOUSE.vent.levels.fl2) / 1000)} м от пола`, "отверстие Ø130, заслонка регулируется рукой");
+  } else if (info.kind === "grille" && info.grille.id === "В6"){
+    const g = info.grille;
+    title = `Вытяжка ${g.id} · кухня, над плитой`;
+    lines.push(`${g.flow} м³/ч — воздух приходит из холла`, "решётка с жироулавливающей сеткой на коробе, 2,65 м",
+      "труба Ø125 к вентилятору, дальше по задней стене выше кровли");
   } else if (info.kind === "grille" && g_kind(info) === "ceiling"){
     const g = info.grille;
     title = `Вытяжка ${g.id} · ${g.where}`;
-    lines.push(`${g.flow} м³/ч — воздух приходит из спальни «${roomName(side, g.room)}» под дверью`,
+    lines.push(`${g.flow} м³/ч — воздух приходит из чистых комнат под дверями`,
       "решётка в подшивном потолке, 2,45 м", "трубы Ø90 к коллектору у вентилятора");
   } else if (info.kind === "grille"){
     const g = info.grille;
