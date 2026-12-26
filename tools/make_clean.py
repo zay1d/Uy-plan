@@ -1,4 +1,4 @@
-"""Чистый план: только стены, окна, проёмы, лестница и размеры (без названий, мебели и инженерки).
+"""Чистый план: стены, окна, проёмы, лестница, названия комнат и размеры (без мебели и инженерки).
 
 Запуск: python3 tools/make_clean.py && node tools/render_clean.js  ->  plan/plan-chistyj.pdf, chistyj-1.png, chistyj-2.png
 """
@@ -31,6 +31,19 @@ DIMS = {
         ("h", 11400, 14475, 7700), ("v", 12000, 7000, 12000), ("h", 14725, 17800, 7700), ("v", 17200, 7000, 12000)],
 }
 
+NAMES = {
+    1: [("Зал", 2500, 3700), ("Зал", 27200, 3700), ("Кухня-столовая", 2500, 10300), ("Кухня-столовая", 27200, 10300),
+        ("Тамбур", 6050, 5700), ("Тамбур", 23650, 5700), ("Холл", 6600, 7800), ("Холл", 22600, 7800),
+        ("Лестница", 5500, 9200), ("Лестница", 24200, 9200), ("Ванная", 9450, 11350), ("Ванная", 19500, 11350),
+        ("С/у", 9350, 9720), ("С/у", 19500, 9720), ("Комната", 12900, 9700), ("Комната", 16300, 9700),
+        ("Двор", 14850, 3000)],
+    2: [("Родители", 2400, 2800), ("Родители", 27300, 2800), ("С/у", 1800, 6150), ("С/у", 27900, 6150),
+        ("Кладовая", 1800, 7900), ("Кладовая", 27900, 7900), ("Детская", 2500, 11000), ("Детская", 27200, 11000),
+        ("Холл", 5200, 5300), ("Холл", 24500, 5300), ("Лестница", 5500, 9200), ("Лестница", 24200, 9200),
+        ("С/у общий", 9650, 11000), ("С/у общий", 19250, 11000), ("Детская", 13250, 10000), ("Детская", 15950, 10000),
+        ("Двор", 14850, 3000)],
+}
+
 sx, sy, cm = mp.sx, mp.sy, mp.cm
 
 
@@ -50,6 +63,7 @@ def build(floor):
          '.stair{fill:none;stroke:#aaa;stroke-width:10}.dim line{stroke:#c0392b;stroke-width:14}'
          '.dim text{font-size:230px;font-weight:700;fill:#c0392b;paint-order:stroke;stroke:#fff;stroke-width:60px}'
          '.w{font-size:190px;fill:#333;paint-order:stroke;stroke:#fff;stroke-width:50px}'
+         '.name{font-size:290px;font-weight:700;fill:#1c2228;paint-order:stroke;stroke:#fff;stroke-width:70px}'
          '.title{font-size:520px;font-weight:700;fill:#111}.note{font-size:250px;fill:#555}</style>',
          f'<rect width="{W}" height="{H}" fill="#fff"/>']
     for _, pts in mp.pdf_symbols(floor, STAIRS, []):
@@ -75,6 +89,8 @@ def build(floor):
         o.append(text(x, y - 70, cm(w)) if d == "h" else text(x + 70, y, cm(w), rot=True))
     for d in DIMS[floor]:
         o.append(mp.dim_h(d[1], d[2], d[3]) if d[0] == "h" else mp.dim_v(d[1], d[2], d[3]))
+    for name, x, y in NAMES[floor]:
+        o.append(f'<text class="name" x="{sx(x)}" y="{sy(y)}" text-anchor="middle">{name}</text>')
     o.append(mp.dim_h(-205, 29905, -1000))
     o.append(mp.dim_v(-750, -200, 13800))
     o.append(f'<text class="title" x="{sx(-205)}" y="900">{floor}-й этаж</text>')

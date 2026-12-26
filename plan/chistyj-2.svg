@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34100 19800" width="341.0mm" height="198.0mm" font-family="DejaVu Sans, Arial, sans-serif">
-<style>.wall{fill:#333}.win{fill:#fff;stroke:#333;stroke-width:14}.winl{stroke:#333;stroke-width:14}.stair{fill:none;stroke:#aaa;stroke-width:10}.dim line{stroke:#c0392b;stroke-width:14}.dim text{font-size:230px;font-weight:700;fill:#c0392b;paint-order:stroke;stroke:#fff;stroke-width:60px}.w{font-size:190px;fill:#333;paint-order:stroke;stroke:#fff;stroke-width:50px}.title{font-size:520px;font-weight:700;fill:#111}.note{font-size:250px;fill:#555}</style>
+<style>.wall{fill:#333}.win{fill:#fff;stroke:#333;stroke-width:14}.winl{stroke:#333;stroke-width:14}.stair{fill:none;stroke:#aaa;stroke-width:10}.dim line{stroke:#c0392b;stroke-width:14}.dim text{font-size:230px;font-weight:700;fill:#c0392b;paint-order:stroke;stroke:#fff;stroke-width:60px}.w{font-size:190px;fill:#333;paint-order:stroke;stroke:#fff;stroke-width:50px}.name{font-size:290px;font-weight:700;fill:#1c2228;paint-order:stroke;stroke:#fff;stroke-width:70px}.title{font-size:520px;font-weight:700;fill:#111}.note{font-size:250px;fill:#555}</style>
 <rect width="34100" height="19800" fill="#fff"/>
 <polyline class="stair" points="9897,8799 8699,8799"/>
 <polyline class="stair" points="8400,6398 7496,6398"/>
@@ -296,6 +296,23 @@
 <g class="dim"><line x1="13400" y1="10200" x2="13400" y2="5200"/><line x1="13310" y1="10290" x2="13490" y2="10110"/><line x1="13310" y1="5290" x2="13490" y2="5110"/><text x="13330" y="7700.0" text-anchor="middle" transform="rotate(-90 13330 7700.0)">500</text></g>
 <g class="dim"><line x1="16125" y1="9500" x2="19200" y2="9500"/><line x1="16035" y1="9590" x2="16215" y2="9410"/><line x1="19110" y1="9590" x2="19290" y2="9410"/><text x="17662.5" y="9430" text-anchor="middle">308</text></g>
 <g class="dim"><line x1="18600" y1="10200" x2="18600" y2="5200"/><line x1="18510" y1="10290" x2="18690" y2="10110"/><line x1="18510" y1="5290" x2="18690" y2="5110"/><text x="18530" y="7700.0" text-anchor="middle" transform="rotate(-90 18530 7700.0)">500</text></g>
+<text class="name" x="3800" y="14400" text-anchor="middle">Родители</text>
+<text class="name" x="28700" y="14400" text-anchor="middle">Родители</text>
+<text class="name" x="3200" y="11050" text-anchor="middle">С/у</text>
+<text class="name" x="29300" y="11050" text-anchor="middle">С/у</text>
+<text class="name" x="3200" y="9300" text-anchor="middle">Кладовая</text>
+<text class="name" x="29300" y="9300" text-anchor="middle">Кладовая</text>
+<text class="name" x="3900" y="6200" text-anchor="middle">Детская</text>
+<text class="name" x="28600" y="6200" text-anchor="middle">Детская</text>
+<text class="name" x="6600" y="11900" text-anchor="middle">Холл</text>
+<text class="name" x="25900" y="11900" text-anchor="middle">Холл</text>
+<text class="name" x="6900" y="8000" text-anchor="middle">Лестница</text>
+<text class="name" x="25600" y="8000" text-anchor="middle">Лестница</text>
+<text class="name" x="11050" y="6200" text-anchor="middle">С/у общий</text>
+<text class="name" x="20650" y="6200" text-anchor="middle">С/у общий</text>
+<text class="name" x="14650" y="7200" text-anchor="middle">Детская</text>
+<text class="name" x="17350" y="7200" text-anchor="middle">Детская</text>
+<text class="name" x="16250" y="14200" text-anchor="middle">Двор</text>
 <g class="dim"><line x1="1195" y1="18200" x2="31305" y2="18200"/><line x1="1105" y1="18290" x2="1285" y2="18110"/><line x1="31215" y1="18290" x2="31395" y2="18110"/><text x="16250.0" y="18130" text-anchor="middle">3011</text></g>
 <g class="dim"><line x1="650" y1="17400" x2="650" y2="3400"/><line x1="560" y1="17490" x2="740" y2="17310"/><line x1="560" y1="3490" x2="740" y2="3310"/><text x="580" y="10400.0" text-anchor="middle" transform="rotate(-90 580 10400.0)">1400</text></g>
 <text class="title" x="1195" y="900">2-й этаж</text>

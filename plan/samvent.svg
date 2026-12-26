@@ -145,6 +145,8 @@
 <text x="251.94" y="55.54" font-size="3.1" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Детская</text>
 <text x="54.14" y="97.68" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Холл</text>
 <text x="232.16" y="97.68" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Холл</text>
+<text x="71.77" y="69.30" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Лестница</text>
+<text x="214.53" y="69.30" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Лестница</text>
 <text x="101.01" y="57.69" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">С/у общий</text>
 <text x="183.14" y="57.69" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">С/у общий</text>
 <text x="126.72" y="63.28" font-size="3.1" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Детская</text>
@@ -358,6 +360,12 @@
 <text x="221.62" y="239.12" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Тамбур</text>
 <text x="66.18" y="219.34" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Холл</text>
 <text x="219.26" y="219.34" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Холл</text>
+<text x="71.77" y="194.40" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Лестница</text>
+<text x="214.53" y="194.40" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Лестница</text>
+<text x="101.44" y="190.53" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Ванная</text>
+<text x="94.99" y="202.48" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">С/у</text>
+<text x="180.56" y="190.53" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Ванная</text>
+<text x="189.16" y="202.48" font-size="2.2" fill="#5b646b" text-anchor="middle" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">С/у</text>
 <text x="124.57" y="201.28" font-size="3.1" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Комната</text>
 <text x="157.43" y="201.28" font-size="3.1" fill="#1c2228" text-anchor="middle" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="0.9" stroke-linejoin="round">Комната</text>
 <polyline points="34.36,280.40 36.08,254.60 53.28,236.54 64.46,233.96 68.76,218.48" fill="none" stroke="#9aa3aa" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1.2 0.9" marker-end="url(#a-flow)"/>
