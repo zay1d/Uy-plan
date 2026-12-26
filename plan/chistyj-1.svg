@@ -1,0 +1,393 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34100 19800" width="341.0mm" height="198.0mm" font-family="DejaVu Sans, Arial, sans-serif">
+<style>.wall{fill:#333}.win{fill:#fff;stroke:#333;stroke-width:14}.winl{stroke:#333;stroke-width:14}.stair{fill:none;stroke:#aaa;stroke-width:10}.dim line{stroke:#c0392b;stroke-width:14}.dim text{font-size:230px;font-weight:700;fill:#c0392b;paint-order:stroke;stroke:#fff;stroke-width:60px}.w{font-size:190px;fill:#333;paint-order:stroke;stroke:#fff;stroke-width:50px}.title{font-size:520px;font-weight:700;fill:#111}.note{font-size:250px;fill:#555}</style>
+<rect width="34100" height="19800" fill="#fff"/>
+<polyline class="stair" points="9897,8799 9400,8799"/>
+<polyline class="stair" points="9196,8799 8699,8799"/>
+<polyline class="stair" points="8400,6398 7496,6398"/>
+<polyline class="stair" points="8699,6703 8699,8799"/>
+<polyline class="stair" points="7196,8799 7196,8739"/>
+<polyline class="stair" points="7196,8709 7196,8589"/>
+<polyline class="stair" points="7196,8559 7196,8440"/>
+<polyline class="stair" points="7196,8410 7196,8290"/>
+<polyline class="stair" points="7196,8260 7196,8140"/>
+<polyline class="stair" points="7196,8110 7196,7991"/>
+<polyline class="stair" points="7196,7961 7196,7841"/>
+<polyline class="stair" points="7196,7811 7196,7691"/>
+<polyline class="stair" points="7196,7661 7196,7542"/>
+<polyline class="stair" points="7196,7512 7196,7392"/>
+<polyline class="stair" points="7196,7362 7196,7302"/>
+<polyline class="stair" points="7196,7302 7196,6703"/>
+<polyline class="stair" points="8400,5200 8400,6398"/>
+<polyline class="stair" points="8100,5200 8100,6398"/>
+<polyline class="stair" points="7801,5200 7801,6398"/>
+<polyline class="stair" points="7496,5200 7496,6398"/>
+<polyline class="stair" points="9897,6703 8699,6703"/>
+<polyline class="stair" points="7196,6703 5999,6703"/>
+<polyline class="stair" points="9897,7003 8699,7003"/>
+<polyline class="stair" points="7196,7003 5999,7003"/>
+<polyline class="stair" points="9897,7302 8699,7302"/>
+<polyline class="stair" points="7196,7302 7136,7302"/>
+<polyline class="stair" points="7106,7302 6987,7302"/>
+<polyline class="stair" points="6957,7302 6837,7302"/>
+<polyline class="stair" points="6807,7302 6687,7302"/>
+<polyline class="stair" points="6657,7302 6538,7302"/>
+<polyline class="stair" points="6508,7302 6388,7302"/>
+<polyline class="stair" points="6358,7302 6238,7302"/>
+<polyline class="stair" points="6208,7302 6089,7302"/>
+<polyline class="stair" points="6059,7302 5999,7302"/>
+<polyline class="stair" points="9897,7601 8699,7601"/>
+<polyline class="stair" points="7196,7601 7136,7601"/>
+<polyline class="stair" points="7106,7601 6987,7601"/>
+<polyline class="stair" points="6957,7601 6837,7601"/>
+<polyline class="stair" points="6807,7601 6687,7601"/>
+<polyline class="stair" points="6657,7601 6538,7601"/>
+<polyline class="stair" points="6508,7601 6388,7601"/>
+<polyline class="stair" points="6358,7601 6238,7601"/>
+<polyline class="stair" points="6208,7601 6089,7601"/>
+<polyline class="stair" points="6059,7601 5999,7601"/>
+<polyline class="stair" points="9897,7901 8699,7901"/>
+<polyline class="stair" points="7196,7901 7136,7901"/>
+<polyline class="stair" points="7106,7901 6987,7901"/>
+<polyline class="stair" points="6957,7901 6837,7901"/>
+<polyline class="stair" points="6807,7901 6687,7901"/>
+<polyline class="stair" points="6657,7901 6538,7901"/>
+<polyline class="stair" points="6508,7901 6388,7901"/>
+<polyline class="stair" points="6358,7901 6238,7901"/>
+<polyline class="stair" points="6208,7901 6089,7901"/>
+<polyline class="stair" points="6059,7901 5999,7901"/>
+<polyline class="stair" points="9897,8200 8699,8200"/>
+<polyline class="stair" points="7196,8200 7136,8200"/>
+<polyline class="stair" points="7106,8200 6987,8200"/>
+<polyline class="stair" points="6957,8200 6837,8200"/>
+<polyline class="stair" points="6807,8200 6687,8200"/>
+<polyline class="stair" points="6657,8200 6538,8200"/>
+<polyline class="stair" points="6508,8200 6388,8200"/>
+<polyline class="stair" points="6358,8200 6238,8200"/>
+<polyline class="stair" points="6208,8200 6089,8200"/>
+<polyline class="stair" points="6059,8200 5999,8200"/>
+<polyline class="stair" points="9897,8500 8699,8500"/>
+<polyline class="stair" points="7196,8500 7136,8500"/>
+<polyline class="stair" points="7106,8500 6987,8500"/>
+<polyline class="stair" points="6957,8500 6837,8500"/>
+<polyline class="stair" points="6807,8500 6687,8500"/>
+<polyline class="stair" points="6657,8500 6538,8500"/>
+<polyline class="stair" points="6508,8500 6388,8500"/>
+<polyline class="stair" points="6358,8500 6238,8500"/>
+<polyline class="stair" points="6208,8500 6089,8500"/>
+<polyline class="stair" points="6059,8500 5999,8500"/>
+<polyline class="stair" points="7196,8799 7136,8799"/>
+<polyline class="stair" points="7106,8799 6987,8799"/>
+<polyline class="stair" points="6957,8799 6837,8799"/>
+<polyline class="stair" points="6807,8799 6687,8799"/>
+<polyline class="stair" points="6657,8799 6538,8799"/>
+<polyline class="stair" points="6508,8799 6388,8799"/>
+<polyline class="stair" points="6358,8799 6238,8799"/>
+<polyline class="stair" points="6208,8799 6089,8799"/>
+<polyline class="stair" points="6059,8799 5999,8799"/>
+<polyline class="stair" points="5999,6703 7196,7302"/>
+<polyline class="stair" points="8801,8799 8801,8518"/>
+<polyline class="stair" points="22597,8799 23100,8799"/>
+<polyline class="stair" points="23298,8799 23801,8799"/>
+<polyline class="stair" points="24100,6398 24998,6398"/>
+<polyline class="stair" points="23801,6703 23801,8799"/>
+<polyline class="stair" points="25298,8799 25298,8739"/>
+<polyline class="stair" points="25298,8709 25298,8589"/>
+<polyline class="stair" points="25298,8559 25298,8440"/>
+<polyline class="stair" points="25298,8410 25298,8290"/>
+<polyline class="stair" points="25298,8260 25298,8140"/>
+<polyline class="stair" points="25298,8110 25298,7991"/>
+<polyline class="stair" points="25298,7961 25298,7841"/>
+<polyline class="stair" points="25298,7811 25298,7691"/>
+<polyline class="stair" points="25298,7661 25298,7542"/>
+<polyline class="stair" points="25298,7512 25298,7392"/>
+<polyline class="stair" points="25298,7362 25298,7302"/>
+<polyline class="stair" points="25298,7302 25298,6703"/>
+<polyline class="stair" points="24100,5200 24100,6398"/>
+<polyline class="stair" points="24400,5200 24400,6398"/>
+<polyline class="stair" points="24699,5200 24699,6398"/>
+<polyline class="stair" points="24998,5200 24998,6398"/>
+<polyline class="stair" points="22597,6703 23801,6703"/>
+<polyline class="stair" points="25298,6703 26501,6703"/>
+<polyline class="stair" points="22597,7003 23801,7003"/>
+<polyline class="stair" points="25298,7003 26501,7003"/>
+<polyline class="stair" points="22597,7302 23801,7302"/>
+<polyline class="stair" points="25298,7302 25358,7302"/>
+<polyline class="stair" points="25388,7302 25507,7302"/>
+<polyline class="stair" points="25537,7302 25663,7302"/>
+<polyline class="stair" points="25693,7302 25813,7302"/>
+<polyline class="stair" points="25843,7302 25962,7302"/>
+<polyline class="stair" points="25992,7302 26112,7302"/>
+<polyline class="stair" points="26142,7302 26262,7302"/>
+<polyline class="stair" points="26292,7302 26411,7302"/>
+<polyline class="stair" points="26441,7302 26501,7302"/>
+<polyline class="stair" points="22597,7601 23801,7601"/>
+<polyline class="stair" points="25298,7601 25358,7601"/>
+<polyline class="stair" points="25388,7601 25507,7601"/>
+<polyline class="stair" points="25537,7601 25663,7601"/>
+<polyline class="stair" points="25693,7601 25813,7601"/>
+<polyline class="stair" points="25843,7601 25962,7601"/>
+<polyline class="stair" points="25992,7601 26112,7601"/>
+<polyline class="stair" points="26142,7601 26262,7601"/>
+<polyline class="stair" points="26292,7601 26411,7601"/>
+<polyline class="stair" points="26441,7601 26501,7601"/>
+<polyline class="stair" points="22597,7901 23801,7901"/>
+<polyline class="stair" points="25298,7901 25358,7901"/>
+<polyline class="stair" points="25388,7901 25507,7901"/>
+<polyline class="stair" points="25537,7901 25663,7901"/>
+<polyline class="stair" points="25693,7901 25813,7901"/>
+<polyline class="stair" points="25843,7901 25962,7901"/>
+<polyline class="stair" points="25992,7901 26112,7901"/>
+<polyline class="stair" points="26142,7901 26262,7901"/>
+<polyline class="stair" points="26292,7901 26411,7901"/>
+<polyline class="stair" points="26441,7901 26501,7901"/>
+<polyline class="stair" points="22597,8200 23801,8200"/>
+<polyline class="stair" points="25298,8200 25358,8200"/>
+<polyline class="stair" points="25388,8200 25507,8200"/>
+<polyline class="stair" points="25537,8200 25663,8200"/>
+<polyline class="stair" points="25693,8200 25813,8200"/>
+<polyline class="stair" points="25843,8200 25962,8200"/>
+<polyline class="stair" points="25992,8200 26112,8200"/>
+<polyline class="stair" points="26142,8200 26262,8200"/>
+<polyline class="stair" points="26292,8200 26411,8200"/>
+<polyline class="stair" points="26441,8200 26501,8200"/>
+<polyline class="stair" points="22597,8500 23801,8500"/>
+<polyline class="stair" points="25298,8500 25358,8500"/>
+<polyline class="stair" points="25388,8500 25507,8500"/>
+<polyline class="stair" points="25537,8500 25663,8500"/>
+<polyline class="stair" points="25693,8500 25813,8500"/>
+<polyline class="stair" points="25843,8500 25962,8500"/>
+<polyline class="stair" points="25992,8500 26112,8500"/>
+<polyline class="stair" points="26142,8500 26262,8500"/>
+<polyline class="stair" points="26292,8500 26411,8500"/>
+<polyline class="stair" points="26441,8500 26501,8500"/>
+<polyline class="stair" points="25298,8799 25358,8799"/>
+<polyline class="stair" points="25388,8799 25507,8799"/>
+<polyline class="stair" points="25537,8799 25663,8799"/>
+<polyline class="stair" points="25693,8799 25813,8799"/>
+<polyline class="stair" points="25843,8799 25962,8799"/>
+<polyline class="stair" points="25992,8799 26112,8799"/>
+<polyline class="stair" points="26142,8799 26262,8799"/>
+<polyline class="stair" points="26292,8799 26411,8799"/>
+<polyline class="stair" points="26441,8799 26501,8799"/>
+<polyline class="stair" points="26501,6703 25298,7302"/>
+<polyline class="stair" points="23699,8799 23699,8518"/>
+<polyline class="stair" points="5999,6703 5999,6763"/>
+<polyline class="stair" points="5999,6793 5999,6913"/>
+<polyline class="stair" points="5999,6943 5999,7062"/>
+<polyline class="stair" points="5999,7092 5999,7212"/>
+<polyline class="stair" points="5999,7242 5999,7362"/>
+<polyline class="stair" points="5999,7392 5999,7512"/>
+<polyline class="stair" points="5999,7542 5999,7661"/>
+<polyline class="stair" points="5999,7691 5999,7811"/>
+<polyline class="stair" points="5999,7841 5999,7961"/>
+<polyline class="stair" points="5999,7991 5999,8110"/>
+<polyline class="stair" points="5999,8140 5999,8260"/>
+<polyline class="stair" points="5999,8290 5999,8410"/>
+<polyline class="stair" points="5999,8440 5999,8559"/>
+<polyline class="stair" points="5999,8589 5999,8709"/>
+<polyline class="stair" points="5999,8739 5999,8799"/>
+<polyline class="stair" points="26501,6703 26501,6763"/>
+<polyline class="stair" points="26501,6793 26501,6913"/>
+<polyline class="stair" points="26501,6943 26501,7062"/>
+<polyline class="stair" points="26501,7092 26501,7212"/>
+<polyline class="stair" points="26501,7242 26501,7362"/>
+<polyline class="stair" points="26501,7392 26501,7512"/>
+<polyline class="stair" points="26501,7542 26501,7661"/>
+<polyline class="stair" points="26501,7691 26501,7811"/>
+<polyline class="stair" points="26501,7841 26501,7961"/>
+<polyline class="stair" points="26501,7991 26501,8110"/>
+<polyline class="stair" points="26501,8140 26501,8260"/>
+<polyline class="stair" points="26501,8290 26501,8410"/>
+<polyline class="stair" points="26501,8440 26501,8559"/>
+<polyline class="stair" points="26501,8589 26501,8709"/>
+<polyline class="stair" points="26501,8739 26501,8799"/>
+<polyline class="stair" points="8897,8796 8798,8697 8699,8796 8798,8895 8897,8796"/>
+<polyline class="stair" points="9298,8703 9298,6398 9298,5799 7196,5799 6598,5799 6598,6500"/>
+<polyline class="stair" points="6598,7003 6472,6500 6723,6500 6598,7003 6598,7003"/>
+<polyline class="stair" points="8400,5200 8400,6398 8484,6452 9208,5200 8400,5200"/>
+<polyline class="stair" points="8484,6452 8651,6613 9897,5895 9897,5200 9208,5200 8484,6452"/>
+<polyline class="stair" points="8699,6703 8651,6613 9897,5895 9897,6703 8699,6703"/>
+<polyline class="stair" points="7496,5200 7496,6398 7412,6452 6693,5200 7496,5200"/>
+<polyline class="stair" points="7412,6452 7250,6613 5999,5895 5999,5200 6693,5200 7412,6452"/>
+<polyline class="stair" points="7196,6703 7250,6613 5999,5895 5999,6703 7196,6703"/>
+<polyline class="stair" points="8798,8440 8759,8479 8798,8518 8837,8479 8798,8440"/>
+<polyline class="stair" points="8801,8440 8801,8062 8801,7967"/>
+<polyline class="stair" points="8798,7883 8759,7922 8798,7961 8837,7922 8798,7883"/>
+<polyline class="stair" points="8801,7889 8801,7506 8801,7416"/>
+<polyline class="stair" points="8798,7332 8759,7371 8798,7410 8837,7371 8798,7332"/>
+<polyline class="stair" points="8801,7338 8801,6955 8801,6673 8729,6554 8544,6368 8424,6302 8178,6302"/>
+<polyline class="stair" points="8094,6299 8133,6338 8172,6299 8133,6260 8094,6299"/>
+<polyline class="stair" points="8100,6302 7717,6302 7472,6302 7352,6368 7166,6554 7100,6673 7100,6733"/>
+<polyline class="stair" points="7097,6805 7136,6766 7097,6727 7059,6766 7097,6805"/>
+<polyline class="stair" points="7100,6811 7100,7188 7100,7248"/>
+<polyline class="stair" points="23795,8796 23696,8697 23597,8796 23696,8895 23795,8796"/>
+<polyline class="stair" points="23202,8703 23202,6398 23202,5799 25298,5799 25902,5799 25902,6500"/>
+<polyline class="stair" points="25902,7003 25777,6500 26022,6500 25902,7003 25902,7003"/>
+<polyline class="stair" points="24100,5200 24100,6398 24016,6452 23292,5200 24100,5200"/>
+<polyline class="stair" points="24016,6452 23849,6613 22597,5895 22597,5200 23292,5200 24016,6452"/>
+<polyline class="stair" points="23801,6703 23849,6613 22597,5895 22597,6703 23801,6703"/>
+<polyline class="stair" points="24998,5200 24998,6398 25088,6452 25807,5200 24998,5200"/>
+<polyline class="stair" points="25088,6452 25250,6613 26501,5895 26501,5200 25807,5200 25088,6452"/>
+<polyline class="stair" points="25298,6703 25250,6613 26501,5895 26501,6703 25298,6703"/>
+<polyline class="stair" points="23696,8440 23657,8479 23696,8518 23735,8479 23696,8440"/>
+<polyline class="stair" points="23699,8440 23699,8062 23699,7967"/>
+<polyline class="stair" points="23696,7883 23657,7922 23696,7961 23735,7922 23696,7883"/>
+<polyline class="stair" points="23699,7889 23699,7506 23699,7416"/>
+<polyline class="stair" points="23696,7332 23657,7371 23696,7410 23735,7371 23696,7332"/>
+<polyline class="stair" points="23699,7338 23699,6955 23699,6673 23771,6554 23950,6368 24070,6302 24322,6302"/>
+<polyline class="stair" points="24394,6299 24355,6260 24316,6299 24355,6338 24394,6299"/>
+<polyline class="stair" points="24400,6302 24777,6302 25028,6302 25148,6368 25328,6554 25400,6673 25400,6733"/>
+<polyline class="stair" points="25397,6805 25435,6766 25397,6727 25358,6766 25397,6805"/>
+<polyline class="stair" points="25400,6811 25400,7188 25400,7248"/>
+<polyline class="stair" points="6011,5380 6765,5380 6765,5781 6011,5781 6011,5380"/>
+<polyline class="stair" points="25735,5380 26483,5380 26483,5781 25735,5781 25735,5380"/>
+<rect class="wall" x="1195" y="3400" width="405" height="14000"/>
+<rect class="wall" x="30900" y="3400" width="405" height="14000"/>
+<rect class="wall" x="1195" y="17000" width="4805" height="400"/>
+<rect class="wall" x="26500" y="17000" width="4805" height="400"/>
+<rect class="wall" x="1195" y="3400" width="4655" height="400"/>
+<rect class="wall" x="26650" y="3400" width="4655" height="400"/>
+<rect class="wall" x="5600" y="12600" width="400" height="4800"/>
+<rect class="wall" x="26500" y="12600" width="400" height="4800"/>
+<rect class="wall" x="5600" y="3400" width="400" height="1800"/>
+<rect class="wall" x="26500" y="3400" width="400" height="1800"/>
+<rect class="wall" x="6000" y="4800" width="250" height="400"/>
+<rect class="wall" x="7150" y="4800" width="8850" height="400"/>
+<rect class="wall" x="16000" y="4800" width="9350" height="400"/>
+<rect class="wall" x="26250" y="4800" width="250" height="400"/>
+<rect class="wall" x="5600" y="10200" width="650" height="400"/>
+<rect class="wall" x="7745" y="10200" width="8255" height="400"/>
+<rect class="wall" x="16000" y="10200" width="8755" height="400"/>
+<rect class="wall" x="26250" y="10200" width="650" height="400"/>
+<rect class="wall" x="15875" y="3230" width="250" height="7370"/>
+<rect class="wall" x="12045" y="9950" width="255" height="250"/>
+<rect class="wall" x="12045" y="5200" width="255" height="3850"/>
+<rect class="wall" x="19700" y="9950" width="250" height="250"/>
+<rect class="wall" x="19700" y="5200" width="250" height="3850"/>
+<rect class="wall" x="11895" y="4675" width="255" height="125"/>
+<rect class="wall" x="11895" y="3210" width="255" height="720"/>
+<rect class="wall" x="19850" y="4675" width="250" height="125"/>
+<rect class="wall" x="19850" y="3210" width="250" height="720"/>
+<rect class="wall" x="1600" y="10200" width="4000" height="120"/>
+<rect class="wall" x="26900" y="10200" width="4000" height="120"/>
+<rect class="wall" x="9895" y="5200" width="255" height="3600"/>
+<rect class="wall" x="10150" y="8150" width="650" height="250"/>
+<rect class="wall" x="11595" y="8150" width="450" height="250"/>
+<rect class="wall" x="10150" y="7005" width="1895" height="115"/>
+<rect class="wall" x="22350" y="5200" width="245" height="3600"/>
+<rect class="wall" x="19950" y="8150" width="450" height="250"/>
+<rect class="wall" x="21200" y="8150" width="1150" height="250"/>
+<rect class="wall" x="19950" y="7005" width="2400" height="115"/>
+<rect class="wall" x="8250" y="12600" width="400" height="400"/>
+<rect class="wall" x="23850" y="12600" width="400" height="400"/>
+<rect class="win" x="2600" y="17000" width="2000" height="400"/>
+<line class="winl" x1="2600" y1="17200.0" x2="4600" y2="17200.0"/>
+<text class="w" x="3600" y="17680" text-anchor="middle">200</text>
+<rect class="win" x="27900" y="17000" width="2000" height="400"/>
+<line class="winl" x1="27900" y1="17200.0" x2="29900" y2="17200.0"/>
+<text class="w" x="28900" y="17680" text-anchor="middle">200</text>
+<rect class="win" x="5600" y="3800" width="400" height="1000"/>
+<line class="winl" x1="5800.0" y1="4800" x2="5800.0" y2="3800"/>
+<text class="w" x="6260" y="4300" text-anchor="middle" transform="rotate(-90 6260 4300)">100</text>
+<rect class="win" x="26500" y="3800" width="400" height="1000"/>
+<line class="winl" x1="26700.0" y1="4800" x2="26700.0" y2="3800"/>
+<text class="w" x="27160" y="4300" text-anchor="middle" transform="rotate(-90 27160 4300)">100</text>
+<rect class="win" x="10400" y="4800" width="750" height="400"/>
+<line class="winl" x1="10400" y1="5000.0" x2="11150" y2="5000.0"/>
+<text class="w" x="10775" y="4690" text-anchor="middle">75</text>
+<rect class="win" x="13045" y="4800" width="2000" height="400"/>
+<line class="winl" x1="13045" y1="5000.0" x2="15045" y2="5000.0"/>
+<text class="w" x="14045" y="4690" text-anchor="middle">200</text>
+<rect class="win" x="16950" y="4800" width="2000" height="400"/>
+<line class="winl" x1="16950" y1="5000.0" x2="18950" y2="5000.0"/>
+<text class="w" x="17950" y="4690" text-anchor="middle">200</text>
+<rect class="win" x="20850" y="4800" width="745" height="400"/>
+<line class="winl" x1="20850" y1="5000.0" x2="21595" y2="5000.0"/>
+<text class="w" x="21222" y="4690" text-anchor="middle">74</text>
+<rect class="win" x="9025" y="10200" width="2000" height="400"/>
+<line class="winl" x1="9025" y1="10400.0" x2="11025" y2="10400.0"/>
+<text class="w" x="10025" y="10880" text-anchor="middle">200</text>
+<rect class="win" x="13045" y="10200" width="2000" height="400"/>
+<line class="winl" x1="13045" y1="10400.0" x2="15045" y2="10400.0"/>
+<text class="w" x="14045" y="10880" text-anchor="middle">200</text>
+<rect class="win" x="16950" y="10200" width="2000" height="400"/>
+<line class="winl" x1="16950" y1="10400.0" x2="18950" y2="10400.0"/>
+<text class="w" x="17950" y="10880" text-anchor="middle">200</text>
+<rect class="win" x="20975" y="10200" width="2000" height="400"/>
+<line class="winl" x1="20975" y1="10400.0" x2="22975" y2="10400.0"/>
+<text class="w" x="21975" y="10880" text-anchor="middle">200</text>
+<rect class="win" x="5765" y="12050" width="65" height="550"/>
+<line class="winl" x1="5797.5" y1="12600" x2="5797.5" y2="12050"/>
+<rect class="win" x="5765" y="10600" width="65" height="550"/>
+<line class="winl" x1="5797.5" y1="11150" x2="5797.5" y2="10600"/>
+<rect class="win" x="8420" y="12050" width="65" height="550"/>
+<line class="winl" x1="8452.5" y1="12600" x2="8452.5" y2="12050"/>
+<rect class="win" x="8420" y="10600" width="65" height="550"/>
+<line class="winl" x1="8452.5" y1="11150" x2="8452.5" y2="10600"/>
+<rect class="win" x="24020" y="12050" width="65" height="550"/>
+<line class="winl" x1="24052.5" y1="12600" x2="24052.5" y2="12050"/>
+<rect class="win" x="24020" y="10600" width="65" height="550"/>
+<line class="winl" x1="24052.5" y1="11150" x2="24052.5" y2="10600"/>
+<rect class="win" x="26670" y="12050" width="65" height="550"/>
+<line class="winl" x1="26702.5" y1="12600" x2="26702.5" y2="12050"/>
+<rect class="win" x="26670" y="10600" width="65" height="550"/>
+<line class="winl" x1="26702.5" y1="11150" x2="26702.5" y2="10600"/>
+<rect class="win" x="6000" y="12770" width="2250" height="60"/>
+<line class="winl" x1="6000" y1="12800.0" x2="8250" y2="12800.0"/>
+<text class="w" x="7125" y="13090" text-anchor="middle">225</text>
+<rect class="win" x="24250" y="12770" width="2250" height="60"/>
+<line class="winl" x1="24250" y1="12800.0" x2="26500" y2="12800.0"/>
+<text class="w" x="25375" y="13090" text-anchor="middle">225</text>
+<text class="w" x="6700" y="5070" text-anchor="middle">90</text>
+<text class="w" x="25800" y="5070" text-anchor="middle">90</text>
+<text class="w" x="7000" y="10470" text-anchor="middle">150</text>
+<text class="w" x="25500" y="10470" text-anchor="middle">150</text>
+<text class="w" x="5870" y="11600" text-anchor="middle" transform="rotate(-90 5870 11600)">90</text>
+<text class="w" x="8520" y="11600" text-anchor="middle" transform="rotate(-90 8520 11600)">90</text>
+<text class="w" x="24120" y="11600" text-anchor="middle" transform="rotate(-90 24120 11600)">90</text>
+<text class="w" x="26770" y="11600" text-anchor="middle" transform="rotate(-90 26770 11600)">90</text>
+<text class="w" x="11200" y="8345" text-anchor="middle">80</text>
+<text class="w" x="12240" y="9500" text-anchor="middle" transform="rotate(-90 12240 9500)">90</text>
+<text class="w" x="20800" y="8345" text-anchor="middle">80</text>
+<text class="w" x="19895" y="9500" text-anchor="middle" transform="rotate(-90 19895 9500)">90</text>
+<text class="w" x="12090" y="4300" text-anchor="middle" transform="rotate(-90 12090 4300)">74</text>
+<text class="w" x="20045" y="4300" text-anchor="middle" transform="rotate(-90 20045 4300)">74</text>
+<g class="dim"><line x1="1600" y1="16450" x2="5600" y2="16450"/><line x1="1510" y1="16540" x2="1690" y2="16360"/><line x1="5510" y1="16540" x2="5690" y2="16360"/><text x="3600.0" y="16380" text-anchor="middle">400</text></g>
+<g class="dim"><line x1="2150" y1="17000" x2="2150" y2="10320"/><line x1="2060" y1="17090" x2="2240" y2="16910"/><line x1="2060" y1="10410" x2="2240" y2="10230"/><text x="2080" y="13660.0" text-anchor="middle" transform="rotate(-90 2080 13660.0)">668</text></g>
+<g class="dim"><line x1="26900" y1="16450" x2="30900" y2="16450"/><line x1="26810" y1="16540" x2="26990" y2="16360"/><line x1="30810" y1="16540" x2="30990" y2="16360"/><text x="28900.0" y="16380" text-anchor="middle">400</text></g>
+<g class="dim"><line x1="30350" y1="17000" x2="30350" y2="10320"/><line x1="30260" y1="17090" x2="30440" y2="16910"/><line x1="30260" y1="10410" x2="30440" y2="10230"/><text x="30280" y="13660.0" text-anchor="middle" transform="rotate(-90 30280 13660.0)">668</text></g>
+<g class="dim"><line x1="1600" y1="9500" x2="5600" y2="9500"/><line x1="1510" y1="9590" x2="1690" y2="9410"/><line x1="5510" y1="9590" x2="5690" y2="9410"/><text x="3600.0" y="9430" text-anchor="middle">400</text></g>
+<g class="dim"><line x1="2150" y1="10200" x2="2150" y2="3800"/><line x1="2060" y1="10290" x2="2240" y2="10110"/><line x1="2060" y1="3890" x2="2240" y2="3710"/><text x="2080" y="7000.0" text-anchor="middle" transform="rotate(-90 2080 7000.0)">640</text></g>
+<g class="dim"><line x1="26900" y1="9500" x2="30900" y2="9500"/><line x1="26810" y1="9590" x2="26990" y2="9410"/><line x1="30810" y1="9590" x2="30990" y2="9410"/><text x="28900.0" y="9430" text-anchor="middle">400</text></g>
+<g class="dim"><line x1="30350" y1="10200" x2="30350" y2="3800"/><line x1="30260" y1="10290" x2="30440" y2="10110"/><line x1="30260" y1="3890" x2="30440" y2="3710"/><text x="30280" y="7000.0" text-anchor="middle" transform="rotate(-90 30280 7000.0)">640</text></g>
+<g class="dim"><line x1="5830" y1="12300" x2="8420" y2="12300"/><line x1="5740" y1="12390" x2="5920" y2="12210"/><line x1="8330" y1="12390" x2="8510" y2="12210"/><text x="7125.0" y="12230" text-anchor="middle">259</text></g>
+<g class="dim"><line x1="6400" y1="12770" x2="6400" y2="10600"/><line x1="6310" y1="12860" x2="6490" y2="12680"/><line x1="6310" y1="10690" x2="6490" y2="10510"/><text x="6330" y="11685.0" text-anchor="middle" transform="rotate(-90 6330 11685.0)">217</text></g>
+<g class="dim"><line x1="24080" y1="12300" x2="26670" y2="12300"/><line x1="23990" y1="12390" x2="24170" y2="12210"/><line x1="26580" y1="12390" x2="26760" y2="12210"/><text x="25375.0" y="12230" text-anchor="middle">259</text></g>
+<g class="dim"><line x1="26100" y1="12770" x2="26100" y2="10600"/><line x1="26010" y1="12860" x2="26190" y2="12680"/><line x1="26010" y1="10690" x2="26190" y2="10510"/><text x="26030" y="11685.0" text-anchor="middle" transform="rotate(-90 26030 11685.0)">217</text></g>
+<g class="dim"><line x1="6000" y1="9850" x2="12045" y2="9850"/><line x1="5910" y1="9940" x2="6090" y2="9760"/><line x1="11955" y1="9940" x2="12135" y2="9760"/><text x="9022.5" y="9780" text-anchor="middle">604</text></g>
+<g class="dim"><line x1="6500" y1="10200" x2="6500" y2="9050"/><line x1="6410" y1="10290" x2="6590" y2="10110"/><line x1="6410" y1="9140" x2="6590" y2="8960"/><text x="6430" y="9625.0" text-anchor="middle" transform="rotate(-90 6430 9625.0)">115</text></g>
+<g class="dim"><line x1="10750" y1="10200" x2="10750" y2="8400"/><line x1="10660" y1="10290" x2="10840" y2="10110"/><line x1="10660" y1="8490" x2="10840" y2="8310"/><text x="10680" y="9300.0" text-anchor="middle" transform="rotate(-90 10680 9300.0)">180</text></g>
+<g class="dim"><line x1="19950" y1="9850" x2="26500" y2="9850"/><line x1="19860" y1="9940" x2="20040" y2="9760"/><line x1="26410" y1="9940" x2="26590" y2="9760"/><text x="23225.0" y="9780" text-anchor="middle">655</text></g>
+<g class="dim"><line x1="26000" y1="10200" x2="26000" y2="9050"/><line x1="25910" y1="10290" x2="26090" y2="10110"/><line x1="25910" y1="9140" x2="26090" y2="8960"/><text x="25930" y="9625.0" text-anchor="middle" transform="rotate(-90 25930 9625.0)">115</text></g>
+<g class="dim"><line x1="21250" y1="10200" x2="21250" y2="8400"/><line x1="21160" y1="10290" x2="21340" y2="10110"/><line x1="21160" y1="8490" x2="21340" y2="8310"/><text x="21180" y="9300.0" text-anchor="middle" transform="rotate(-90 21180 9300.0)">180</text></g>
+<g class="dim"><line x1="6000" y1="6300" x2="9895" y2="6300"/><line x1="5910" y1="6390" x2="6090" y2="6210"/><line x1="9805" y1="6390" x2="9985" y2="6210"/><text x="7947.5" y="6230" text-anchor="middle">390</text></g>
+<g class="dim"><line x1="7950" y1="9050" x2="7950" y2="5200"/><line x1="7860" y1="9140" x2="8040" y2="8960"/><line x1="7860" y1="5290" x2="8040" y2="5110"/><text x="7880" y="7125.0" text-anchor="middle" transform="rotate(-90 7880 7125.0)">385</text></g>
+<g class="dim"><line x1="22595" y1="6300" x2="26500" y2="6300"/><line x1="22505" y1="6390" x2="22685" y2="6210"/><line x1="26410" y1="6390" x2="26590" y2="6210"/><text x="24547.5" y="6230" text-anchor="middle">390</text></g>
+<g class="dim"><line x1="24550" y1="9050" x2="24550" y2="5200"/><line x1="24460" y1="9140" x2="24640" y2="8960"/><line x1="24460" y1="5290" x2="24640" y2="5110"/><text x="24480" y="7125.0" text-anchor="middle" transform="rotate(-90 24480 7125.0)">385</text></g>
+<g class="dim"><line x1="10150" y1="6550" x2="12045" y2="6550"/><line x1="10060" y1="6640" x2="10240" y2="6460"/><line x1="11955" y1="6640" x2="12135" y2="6460"/><text x="11097.5" y="6480" text-anchor="middle">190</text></g>
+<g class="dim"><line x1="11700" y1="7005" x2="11700" y2="5200"/><line x1="11610" y1="7095" x2="11790" y2="6915"/><line x1="11610" y1="5290" x2="11790" y2="5110"/><text x="11630" y="6102.5" text-anchor="middle" transform="rotate(-90 11630 6102.5)">180</text></g>
+<g class="dim"><line x1="10150" y1="7850" x2="12045" y2="7850"/><line x1="10060" y1="7940" x2="10240" y2="7760"/><line x1="11955" y1="7940" x2="12135" y2="7760"/><text x="11097.5" y="7780" text-anchor="middle">190</text></g>
+<g class="dim"><line x1="11700" y1="8150" x2="11700" y2="7120"/><line x1="11610" y1="8240" x2="11790" y2="8060"/><line x1="11610" y1="7210" x2="11790" y2="7030"/><text x="11630" y="7635.0" text-anchor="middle" transform="rotate(-90 11630 7635.0)">103</text></g>
+<g class="dim"><line x1="19950" y1="6550" x2="22350" y2="6550"/><line x1="19860" y1="6640" x2="20040" y2="6460"/><line x1="22260" y1="6640" x2="22440" y2="6460"/><text x="21150.0" y="6480" text-anchor="middle">240</text></g>
+<g class="dim"><line x1="21900" y1="7005" x2="21900" y2="5200"/><line x1="21810" y1="7095" x2="21990" y2="6915"/><line x1="21810" y1="5290" x2="21990" y2="5110"/><text x="21830" y="6102.5" text-anchor="middle" transform="rotate(-90 21830 6102.5)">180</text></g>
+<g class="dim"><line x1="19950" y1="7850" x2="22350" y2="7850"/><line x1="19860" y1="7940" x2="20040" y2="7760"/><line x1="22260" y1="7940" x2="22440" y2="7760"/><text x="21150.0" y="7780" text-anchor="middle">240</text></g>
+<g class="dim"><line x1="21900" y1="8150" x2="21900" y2="7120"/><line x1="21810" y1="8240" x2="21990" y2="8060"/><line x1="21810" y1="7210" x2="21990" y2="7030"/><text x="21830" y="7635.0" text-anchor="middle" transform="rotate(-90 21830 7635.0)">103</text></g>
+<g class="dim"><line x1="12300" y1="9500" x2="15875" y2="9500"/><line x1="12210" y1="9590" x2="12390" y2="9410"/><line x1="15785" y1="9590" x2="15965" y2="9410"/><text x="14087.5" y="9430" text-anchor="middle">358</text></g>
+<g class="dim"><line x1="12900" y1="10200" x2="12900" y2="5200"/><line x1="12810" y1="10290" x2="12990" y2="10110"/><line x1="12810" y1="5290" x2="12990" y2="5110"/><text x="12830" y="7700.0" text-anchor="middle" transform="rotate(-90 12830 7700.0)">500</text></g>
+<g class="dim"><line x1="16125" y1="9500" x2="19700" y2="9500"/><line x1="16035" y1="9590" x2="16215" y2="9410"/><line x1="19610" y1="9590" x2="19790" y2="9410"/><text x="17912.5" y="9430" text-anchor="middle">358</text></g>
+<g class="dim"><line x1="19100" y1="10200" x2="19100" y2="5200"/><line x1="19010" y1="10290" x2="19190" y2="10110"/><line x1="19010" y1="5290" x2="19190" y2="5110"/><text x="19030" y="7700.0" text-anchor="middle" transform="rotate(-90 19030 7700.0)">500</text></g>
+<g class="dim"><line x1="1195" y1="18200" x2="31305" y2="18200"/><line x1="1105" y1="18290" x2="1285" y2="18110"/><line x1="31215" y1="18290" x2="31395" y2="18110"/><text x="16250.0" y="18130" text-anchor="middle">3011</text></g>
+<g class="dim"><line x1="650" y1="17400" x2="650" y2="3400"/><line x1="560" y1="17490" x2="740" y2="17310"/><line x1="560" y1="3490" x2="740" y2="3310"/><text x="580" y="10400.0" text-anchor="middle" transform="rotate(-90 580 10400.0)">1400</text></g>
+<text class="title" x="1195" y="900">1-й этаж</text>
+<text class="note" x="5600" y="880">размеры в сантиметрах</text>
+</svg>
